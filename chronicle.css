@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background: radial-gradient(ellipse at 50% 40%, #242b32, #111419 70%);
+  color: #f2ede1;
+  font-family: Georgia, "DejaVu Serif", serif;
+}
+main { padding: 3rem 1rem; }
+svg { width: min(14rem, 55vw); color: #d3b57f; }
+.series {
+  color: #d3b57f;
+  font: 500 .78rem/1.6 system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .24em;
+  margin-top: 2rem;
+}
+h1 { margin: .35em 0; font-size: clamp(2.4rem, 7vw, 5rem); font-weight: normal; }
+p {
+  margin: auto;
+  max-width: 29em;
+  text-wrap: balance;
+  color: #bebdb9;
+  font-size: clamp(1rem, 2vw, 1.24rem);
+  line-height: 1.65;
+}
