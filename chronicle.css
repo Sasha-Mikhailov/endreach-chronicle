@@ -52,7 +52,6 @@ footer { border-top: 1px solid var(--line); margin-top: 4rem; }
   padding-block: clamp(2rem, 5vw, 5rem);
 }
 .cover:has(img) { min-height: clamp(18rem, 27vw, 28rem); }
-.cover--illustrated > img { object-position: 78% 50%; }
 .front:has(img) { min-height: clamp(22rem, 33vw, 33rem); }
 .cover img, .cover::after {
   position: absolute;
