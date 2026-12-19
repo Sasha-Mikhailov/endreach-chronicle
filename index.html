@@ -4,20 +4,55 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Летопись Пределья</title>
-  <link rel="stylesheet" href="./chronicle.css">
+  <link rel="stylesheet" href="/endreach-chronicle/chronicle.css">
+  <script defer src="/endreach-chronicle/chronicle.js"></script>
 </head>
-<body>
-  <main>
-    <svg viewBox="0 0 240 120" aria-hidden="true" fill="none" stroke="currentColor">
-      <circle cx="120" cy="58" r="44" stroke-dasharray="1 4"/>
-      <circle cx="120" cy="58" r="34"/>
-      <path d="M120 0l6 49 76 9-76 9-6 49-6-49-76-9 76-9Z"/>
-      <path fill="currentColor" d="M120 0v58l6-9zm0 116V58l-6 9zM38 58h82l-6-9zm164 0h-82l6 9z"/>
-      <path d="M88 26l64 64m0-64L88 90M0 58h26m188 0h26"/>
-    </svg>
-    <p class="series">Тысяча Странствий</p>
-    <h1>Летопись Пределья</h1>
-    <p>Первые свитки ещё в пути. Скоро здесь появятся истории народов и предания далёких земель.</p>
+<body id="top">
+  <a class="skip" href="#main">К содержанию</a>
+  <header>
+    <nav class="wrap" aria-label="Летопись">
+      <a class="brand" href="/endreach-chronicle/">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" aria-hidden="true">
+          <circle cx="18" cy="18" r="15"/>
+          <path d="M18 0 21 15 34 18 21 21 18 36 15 21 2 18 15 15Z" fill="currentColor"/>
+          <path d="M7 7 29 29M7 29 29 7"/>
+        </svg>
+        Летопись Пределья
+      </a>
+      <a href="/endreach-chronicle/#catalog">Каталог</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="cover front">
+      
+      <div class="wrap">
+        <p class="label">Тысяча Странствий</p>
+        <h1>Летопись Пределья</h1>
+        
+      </div>
+    </div>
+    
+  <section id="catalog" class="wrap" aria-labelledby="catalog-title">
+  <div class="toolbar">
+    <h2 id="catalog-title">Каталог</h2>
+    <input type="search" hidden aria-label="Поиск по каталогу" placeholder="Поиск по каталогу">
+  </div>
+  <div class="cards">
+    
+      <a class="card" href="/endreach-chronicle/lazarus-chalice/">
+        
+        <div>
+          
+          <h3>Чаша Лазаря и сказание о Гарбьорне</h3>
+          <p>По сказанию, воин Гарбьорн испил из Чаши Лазаря и обрёл вечную жизнь ценой рассудка. С тех пор в песках Айларо ищут и город, где закончился его путь, и…</p>
+        </div>
+      </a>
+    
+  </div>
+  <p role="status"></p>
+</section>
+
   </main>
+  <footer class="wrap"><a href="/endreach-chronicle/">Летопись Пределья</a><a href="#top">Наверх ↑</a></footer>
 </body>
 </html>
