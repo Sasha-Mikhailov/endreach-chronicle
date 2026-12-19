@@ -53,6 +53,7 @@ footer { border-top: 1px solid var(--line); margin-top: 4rem; }
 }
 .cover:has(img) { min-height: clamp(18rem, 27vw, 28rem); }
 .front:has(img) { min-height: clamp(22rem, 33vw, 33rem); }
+.front.cover--illustrated > img { object-position: var(--home-cover-position); }
 .cover img, .cover::after {
   position: absolute;
   inset: 0;
@@ -129,7 +130,7 @@ input::placeholder { color: var(--muted); }
   .prose { font-size: 1.08rem; }
 }
 @media (max-width: 34rem) {
-  .front img { object-position: 80% center; }
+  .front.cover--illustrated > img { object-position: 63% 50%; }
   .member { display: block; }
   .member img { width: 5rem; margin-bottom: .75rem; }
   input { width: 100%; }
