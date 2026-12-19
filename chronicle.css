@@ -109,15 +109,24 @@ input::placeholder { color: var(--muted); }
 .prose { max-width: 44rem; margin-inline: auto; width: 100%; font: 1.15rem/1.75 var(--serif); }
 .prose h2 { margin-top: 2.25em; }
 .prose h3 { margin-top: 1.8em; }
-.prose > :first-child, .member h3 { margin-top: 0; }
+.prose > :first-child { margin-top: 0; }
 .prose img { max-width: 100%; height: auto; }
 .prose figure { margin: 2rem 0; }
 .prose blockquote { margin: 2rem 0; border-left: 2px solid var(--gold); padding-left: 1.25rem; font-style: italic; }
 .prose pre, .prose table { display: block; overflow-x: auto; }
 .prose :is(td, th) { padding: .5rem; border-bottom: 1px solid var(--line); }
-.member { display: flex; align-items: start; gap: 1.5rem; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--line); }
-.member img { width: 6rem; border-radius: 50%; border: 1px solid var(--gold); }
-.role { margin: .35rem 0; color: var(--gold); font: .95rem/1.5 var(--sans); }
+/* Teams */
+#roster { margin-top: 1.45em; }
+.party-member-heading { display: flex; align-items: baseline; gap: .45rem; }
+.party-roster { list-style: none; padding: 0; margin: 0; }
+.party-member { display: flex; align-items: flex-start; gap: clamp(.85rem, 3vw, 1.5rem); padding-block: 1.25rem; border-top: 1px solid var(--line); }
+.party-portrait { flex: none; width: clamp(4rem, 12vw, 6.75rem); border-radius: 50%; border: 1px solid var(--gold); }
+.party-member-copy { min-width: 0; overflow-wrap: anywhere; }
+.party-member h3 { margin: 0; scroll-margin-top: 1rem; }
+.party-member h3:target { color: var(--gold); }
+.party-member p { margin: .35rem 0; }
+.party-member p:first-of-type > strong:only-child { color: var(--gold); }
+.party-permalink { display: inline-flex; min-width: 1.5rem; min-height: 1.5rem; align-items: center; color: var(--muted); }
 
 @media (max-width: 50rem) {
   .reading:has(nav) { display: block; }
@@ -131,10 +140,9 @@ input::placeholder { color: var(--muted); }
 }
 @media (max-width: 34rem) {
   .front.cover--illustrated > img { object-position: 63% 50%; }
-  .member { display: block; }
-  .member img { width: 5rem; margin-bottom: .75rem; }
   input { width: 100%; }
   .brand { font-size: 1rem; }
+  header nav > a:last-child { white-space: nowrap; }
 }
 
 .portraits {

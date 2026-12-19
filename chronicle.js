@@ -8,7 +8,7 @@ if (catalog) {
 
   if (cards.length) {
     search.hidden = false;
-    const entries = cards.map(card => [card, normalize(card.textContent)]);
+    const entries = cards.map(card => [card, normalize(`${card.textContent} ${card.dataset.searchTerms || ""}`)]);
     function filterCards() {
       const words = normalize(search.value).split(" ");
       let count = 0;
