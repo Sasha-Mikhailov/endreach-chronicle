@@ -4,6 +4,7 @@ const catalog = document.querySelector("#catalog");
 if (catalog) {
   const search = catalog.querySelector("input");
   const cards = [...catalog.querySelectorAll(".card")];
+  const groups = [...catalog.querySelectorAll("[data-catalog-group]")];
   const statusLine = catalog.querySelector('[role="status"]');
 
   if (cards.length) {
@@ -16,10 +17,18 @@ if (catalog) {
         card.hidden = !words.every(word => text.includes(word));
         if (!card.hidden) count++;
       }
+      for (const group of groups) group.hidden = !group.querySelector(".card:not([hidden])");
       statusLine.textContent = !count ? "Ничего не найдено. Измените запрос."
         : search.value ? `Найдено статей: ${count}` : "";
     }
     search.addEventListener("input", filterCards);
+    for (const shelf of document.querySelectorAll("[data-catalog-shelf]")) {
+      shelf.addEventListener("click", event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !search.value) return;
+        search.value = "";
+        filterCards();
+      });
+    }
     filterCards();
   }
 }

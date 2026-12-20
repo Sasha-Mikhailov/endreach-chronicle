@@ -75,6 +75,32 @@ footer { border-top: 1px solid var(--line); margin-top: 4rem; }
 .label { margin: 0 0 .75rem; color: var(--gold); font: 600 .75rem/1.5 var(--sans); text-transform: uppercase; letter-spacing: .14em; }
 .lead { max-width: 48ch; font: 1.25rem/1.55 var(--serif); margin: 1rem 0 0; }
 
+/* Homepage */
+.home-intro, .home-section { margin-top: clamp(2rem, 5vw, 3.5rem); }
+.home-intro > p { max-width: 62ch; margin: 0 0 1.2rem; font: 1.2rem/1.6 var(--serif); }
+.home-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.3rem; }
+.home-primary { display: inline-block; padding: .6rem 1rem; border: 1px solid var(--gold); text-decoration: none; }
+.home-featured, .home-shelves { display: grid; gap: .8rem; margin: 1rem 0 0; }
+.home-featured { grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+.home-shelves { grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); padding: 0; list-style: none; }
+.home-feature, .home-shelf {
+  display: block;
+  height: 100%;
+  padding: 1rem;
+  color: var(--ink);
+  text-decoration: none;
+  border: 1px solid var(--line);
+  background: var(--panel);
+}
+.home-feature:hover { border-color: var(--gold); }
+.home-feature p { color: var(--muted); margin: .4rem 0 0; }
+.home-shelf { display: flex; flex-direction: column; gap: .55rem; }
+.home-shelf h3 { font-size: 1.2rem; }
+.home-shelf ul { padding: 0; margin: 0; list-style: none; font-size: .92rem; }
+.home-shelf ul a { color: var(--muted); }
+.home-shelf ul a:hover { color: var(--ink); }
+.home-shelf-all { margin-top: auto; font-size: .9rem; }
+
 /* Catalog */
 .toolbar { margin: 2.25rem 0 1.5rem; flex-wrap: wrap; }
 input {
@@ -93,7 +119,10 @@ input::placeholder { color: var(--muted); }
 .card:hover, .card:focus-visible { border-color: var(--gold); }
 .card > img { display: block; width: 100%; aspect-ratio: 2.25; object-fit: cover; }
 .card div:not(.portraits) { padding: 1.35rem; }
-.card h3 + p { color: var(--muted); margin: .65rem 0 0; }
+.catalog-group { margin: 1.6rem 0 2rem; }
+.catalog-group > h3 { margin-bottom: .85rem; }
+.catalog-group .card h4 { margin: 0; font: 400 1.5rem/1.2 var(--serif); text-wrap: balance; }
+.card h4 + p { color: var(--muted); margin: .65rem 0 0; }
 
 /* Long-form reading */
 .reading { margin-top: 2.5rem; }
