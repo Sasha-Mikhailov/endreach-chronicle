@@ -139,7 +139,6 @@ input::placeholder { color: var(--muted); }
   .prose { font-size: 1.08rem; }
 }
 @media (max-width: 34rem) {
-  .front.cover--illustrated > img { object-position: 63% 50%; }
   input { width: 100%; }
   .brand { font-size: 1rem; }
   header nav > a:last-child { white-space: nowrap; }
