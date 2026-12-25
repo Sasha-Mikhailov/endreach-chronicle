@@ -57,23 +57,32 @@
     </div>
   </section>
   
-  <section class="wrap home-section" aria-labelledby="featured-title">
+  <section id="featured" class="wrap home-section" aria-labelledby="featured-title">
     <h2 id="featured-title">С чего начать</h2>
-    <div class="home-featured">
+    <div class="home-featured" data-feature-count="3">
       
-      <a class="home-feature" href="/eras/">
-        <h3>Эпохи Пределья</h3>
-        <p>Откуда начинается история мира и как сменялись его эпохи.</p>
+      <a class="home-feature" data-feature-card href="/eras/">
+        <img data-feature-cover src="/media/eras.webp" alt="Каменная плита, шлем и паровая машина на одном столе" width="1800" height="600" style="object-position: 75% 50%" loading="lazy" decoding="async">
+        <div class="feature-copy">
+          <h3>Эпохи Пределья</h3>
+          <p>Откуда начинается история мира и как сменялись его эпохи.</p>
+        </div>
       </a>
       
-      <a class="home-feature" href="/lazarus-chalice/">
-        <h3>Чаша Лазаря и сказание о Гарбьорне</h3>
-        <p>Один артефакт, через который можно познакомиться с преданиями Пределья.</p>
+      <a class="home-feature" data-feature-card href="/lazarus-chalice/">
+        <img data-feature-cover src="/media/lazarus-chalice-hero.webp" alt="Тёмная чаша и фонарь на каменном столе у арки" width="1800" height="600" style="object-position: 78% 50%" loading="lazy" decoding="async">
+        <div class="feature-copy">
+          <h3>Чаша Лазаря и сказание о Гарбьорне</h3>
+          <p>Один артефакт, через который можно познакомиться с преданиями Пределья.</p>
+        </div>
       </a>
       
-      <a class="home-feature" href="/parties/49-fingers/">
-        <h3>Банда 49 пальцев</h3>
-        <p>Знакомство с героями одной из команд Пределья.</p>
+      <a class="home-feature" data-feature-card href="/parties/49-fingers/">
+        
+        <div class="feature-copy">
+          <h3>Банда 49 пальцев</h3>
+          <p>Знакомство с героями одной из команд Пределья.</p>
+        </div>
       </a>
       
     </div>
@@ -85,7 +94,7 @@
     <ul class="home-shelves">
       
       <li class="home-shelf">
-        <h3>Земли и народы</h3>
+        <h3><span class="shelf-icon" aria-hidden="true">◇</span>Земли и народы</h3>
         <ul>
           
           <li><a href="/antar/">Антар</a></li>
@@ -98,7 +107,7 @@
       </li>
       
       <li class="home-shelf">
-        <h3>Боги и верования</h3>
+        <h3><span class="shelf-icon" aria-hidden="true">✧</span>Боги и верования</h3>
         <ul>
           
           <li><a href="/agnis/">Агнис</a></li>
@@ -111,7 +120,7 @@
       </li>
       
       <li class="home-shelf">
-        <h3>История и предания</h3>
+        <h3><span class="shelf-icon" aria-hidden="true">◈</span>История и предания</h3>
         <ul>
           
           <li><a href="/age-of-dragons/">Расцвет и упадок драконов</a></li>
@@ -124,7 +133,7 @@
       </li>
       
       <li class="home-shelf">
-        <h3>За игровым столом</h3>
+        <h3><span class="shelf-icon" aria-hidden="true">⬡</span>За игровым столом</h3>
         <ul>
           
           <li><a href="/hilda/">Хильда</a></li>
