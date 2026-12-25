@@ -139,7 +139,7 @@
     </ul>
   </nav>
   
-  <section id="catalog" class="wrap" aria-labelledby="catalog-title">
+  <section id="catalog" class="wrap" data-mode="atlas" aria-labelledby="catalog-title">
   <div class="toolbar">
     <h2 id="catalog-title">Каталог</h2>
     <input type="search" hidden aria-label="Поиск по каталогу" placeholder="Поиск по каталогу">
@@ -150,354 +150,422 @@
     <h3 id="catalog-lands-title">Земли и народы</h3>
     <div class="cards">
     
-      <a class="card" href="/antar/">
+      <a class="card" data-catalog-card href="/antar/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/endreach.webp" alt="Крепость на склоне горы над рекой под грозовым небом" width="1800" height="600" style="object-position: 76% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Государства</p>
           <h4>Антар</h4>
-          <p>Антарское королевство известно по событиям Красной эпохи. В Чёрную эпоху в летописи появляется одноимённый город с мануфактурами и оживлённой торговлей.</p>
+          <p class="card-summary">Антарское королевство известно по событиям Красной эпохи. В Чёрную эпоху в летописи появляется одноимённый город с мануфактурами и оживлённой торговлей.</p>
         </div>
       </a>
     
-      <a class="card" href="/aylarian-caliphate/">
+      <a class="card" data-catalog-card href="/aylarian-caliphate/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/aylarian-caliphate-hero.webp" alt="Торговцы передают тюк под навесом у дороги в Айларийском халифате" width="1800" height="600" style="object-position: 82% 43%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Государства</p>
           <h4>Айларийский халифат</h4>
-          <p>Столица Айларийского халифата, Эффос, стоит между морем и пустыней. Через его рынки идут торговые пути к Йаале и Западным Королевствам.</p>
+          <p class="card-summary">Столица Айларийского халифата, Эффос, стоит между морем и пустыней. Через его рынки идут торговые пути к Йаале и Западным Королевствам.</p>
         </div>
       </a>
     
-      <a class="card" href="/balma/">
+      <a class="card" data-catalog-card href="/balma/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/balma.webp" alt="Каменная арка и фигура у фонаря на мокрой улице" width="1800" height="600" style="object-position: 86% 30%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">География</p>
           <h4>Балма и Корг</h4>
-          <p>Старый город, известный по истории «Очень Грязные Дела». Здесь чтят память обсида Корга, погибшего при защите жителей.</p>
+          <p class="card-summary">Старый город, известный по истории «Очень Грязные Дела». Здесь чтят память обсида Корга, погибшего при защите жителей.</p>
         </div>
       </a>
     
-      <a class="card" href="/dark-elves/">
+      <a class="card" data-catalog-card href="/dark-elves/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/dark-elves-hero.webp" alt="Два тёмных эльфа в каменном переулке при свете фонарей и фиолетовых чар" width="1800" height="600" style="object-position: 75% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Тёмные эльфы</h4>
-          <p>Большинство тёмных эльфов покинуло древние леса и живёт в городах. Там ценят их мастерство телохранителей и наёмников, хотя их репутация порой внушает страх.</p>
+          <p class="card-summary">Большинство тёмных эльфов покинуло древние леса и живёт в городах. Там ценят их мастерство телохранителей и наёмников, хотя их репутация порой внушает страх.</p>
         </div>
       </a>
     
-      <a class="card" href="/donunheim/">
+      <a class="card" data-catalog-card href="/donunheim/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/donunheim.webp" alt="Двое кузнецов у раскалённой наковальни" width="1800" height="600" style="object-position: 77% 35%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Донунхейм и гномьи кланы</h4>
-          <p>Кланы северных гор, кузнецы и рунные мастера. После Войны Самоцветов многие гномы вышли из-под гор и обосновались в больших городах.</p>
+          <p class="card-summary">Кланы северных гор, кузнецы и рунные мастера. После Войны Самоцветов многие гномы вышли из-под гор и обосновались в больших городах.</p>
         </div>
       </a>
     
-      <a class="card" href="/douk/">
+      <a class="card" data-catalog-card href="/douk/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/douk-hero.webp" alt="Парусник в штормовом море у скалистых островов" width="1800" height="600" style="object-position: 87% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">География</p>
           <h4>Доук</h4>
-          <p>Доук известен своими мореплавателями. На его островах выходят в море с детства; среди местных жителей есть торговцы, пираты, контрабандисты и дуэлянты.</p>
+          <p class="card-summary">Доук известен своими мореплавателями. На его островах выходят в море с детства; среди местных жителей есть торговцы, пираты, контрабандисты и дуэлянты.</p>
         </div>
       </a>
     
-      <a class="card" href="/dragonkin/">
+      <a class="card" data-catalog-card href="/dragonkin/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/dragonkin-hero.webp" alt="Двое драконидов у стены горной крепости" width="1800" height="600" style="object-position: 79% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Дракониды</h4>
-          <p>В жилах драконидов течёт кровь настоящих драконов. Они берегут память своего дома, а за стенами родовых замков ищут славу, знания и применение старым клятвам.</p>
+          <p class="card-summary">В жилах драконидов течёт кровь настоящих драконов. Они берегут память своего дома, а за стенами родовых замков ищут славу, знания и применение старым клятвам.</p>
         </div>
       </a>
     
-      <a class="card" href="/effos/">
+      <a class="card" data-catalog-card href="/effos/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/effos.webp" alt="Огни города с золотыми куполами отражаются в гавани" width="1800" height="600" style="object-position: 76% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">География</p>
           <h4>Эффос</h4>
-          <p>Столица Айларийского халифата между морем и пустыней. Торговые пути связывают её с Йаалой и Западными Королевствами.</p>
+          <p class="card-summary">Столица Айларийского халифата между морем и пустыней. Торговые пути связывают её с Йаалой и Западными Королевствами.</p>
         </div>
       </a>
     
-      <a class="card" href="/elves/">
+      <a class="card" data-catalog-card href="/elves/">
         
-        <div>
-          
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Эльфы</h4>
-          <p>В Летописи есть отдельные статьи о светлых и тёмных эльфах. Эти народы связывает давний разрыв: светлые отвергли тёмных, после чего многие тёмные эльфы…</p>
+          <p class="card-summary">В Летописи есть отдельные статьи о светлых и тёмных эльфах. Эти народы связывает давний разрыв: светлые отвергли тёмных, после чего многие тёмные эльфы…</p>
         </div>
       </a>
     
-      <a class="card" href="/eteran/">
+      <a class="card" data-catalog-card href="/eteran/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/eteran-hero.webp" alt="Скальное плато над Великой Пустыней Этерана на рассвете" width="1800" height="600" style="object-position: 81% 44%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">География</p>
           <h4>Этеран</h4>
-          <p>Этеран лежит к востоку от Западных Королевств. Большую часть этого материка занимает Великая Пустыня.</p>
+          <p class="card-summary">Этеран лежит к востоку от Западных Королевств. Большую часть этого материка занимает Великая Пустыня.</p>
         </div>
       </a>
     
-      <a class="card" href="/forgotten-lands/">
+      <a class="card" data-catalog-card href="/forgotten-lands/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/forgotten-lands-hero.webp" alt="Дымящийся вулкан над затянутыми туманом джунглями" width="1800" height="600" style="object-position: 86% 46%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">География</p>
           <h4>Забытые Земли</h4>
-          <p>Забытые Земли — материк на северо-западе Пределья. В рассказах о нём встречаются густые джунгли и вулканы, а также пустоши, где путникам грозят чудовища и…</p>
+          <p class="card-summary">Забытые Земли — материк на северо-западе Пределья. В рассказах о нём встречаются густые джунгли и вулканы, а также пустоши, где путникам грозят чудовища и…</p>
         </div>
       </a>
     
-      <a class="card" href="/free-peoples/">
+      <a class="card" data-catalog-card href="/free-peoples/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/free-peoples-hero.webp" alt="Двое путников у ступенчатого храма в джунглях: один в треуголке, другой с копьём" width="1800" height="600" style="object-position: 77% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Вольные народы</h4>
-          <p>В справочнике так называют несколько независимых народов. Это общее название, а не указание на единое происхождение или государство. Вольные народы не…</p>
+          <p class="card-summary">В справочнике так называют несколько независимых народов. Это общее название, а не указание на единое происхождение или государство. Вольные народы не…</p>
         </div>
       </a>
     
-      <a class="card" href="/free-valley/">
+      <a class="card" data-catalog-card href="/free-valley/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/free-valley-hero.webp" alt="Селение и извилистая река в долине, окружённой горами" width="1800" height="600" style="object-position: 83% 54%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">География</p>
           <h4>Долина Вольных</h4>
-          <p>До конца Красной эпохи Долина Вольных была цветущей землёй и убежищем для беглецов из разных краёв. От окружающих земель её отделяет горная цепь.</p>
+          <p class="card-summary">До конца Красной эпохи Долина Вольных была цветущей землёй и убежищем для беглецов из разных краёв. От окружающих земель её отделяет горная цепь.</p>
         </div>
       </a>
     
-      <a class="card" href="/humans/">
+      <a class="card" data-catalog-card href="/humans/">
         
-        <div>
-          
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Народы людей</h4>
-          <p>Люди Пределья живут в разных землях и не составляют единого народа. Справочник называет людьми, в частности, имперцев, северян и такхари. О каждом из этих…</p>
+          <p class="card-summary">Люди Пределья живут в разных землях и не составляют единого народа. Справочник называет людьми, в частности, имперцев, северян и такхари. О каждом из этих…</p>
         </div>
       </a>
     
-      <a class="card" href="/imperials/">
+      <a class="card" data-catalog-card href="/imperials/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/imperials.webp" alt="Двое путников у городских ворот под дождём" width="1800" height="600" style="object-position: 76% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Имперцы</h4>
-          <p>Люди Западных Королевств, сохранившие имперскую идентичность после распада Антарской империи.</p>
+          <p class="card-summary">Люди Западных Королевств, сохранившие имперскую идентичность после распада Антарской империи.</p>
         </div>
       </a>
     
-      <a class="card" href="/khishites/">
+      <a class="card" data-catalog-card href="/khishites/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/khishites-hero.webp" alt="Двое путников пробираются между корнями у древнего храма" width="1800" height="600" style="object-position: 78% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Хишиты</h4>
-          <p>Хишиты ведут свою историю с Белой эпохи. Одни скрываются среди джунглей Забытых Земель, а память о других связана с городами на восточных берегах Этерана.</p>
+          <p class="card-summary">Хишиты ведут свою историю с Белой эпохи. Одни скрываются среди джунглей Забытых Земель, а память о других связана с городами на восточных берегах Этерана.</p>
         </div>
       </a>
     
-      <a class="card" href="/ktans/">
+      <a class="card" data-catalog-card href="/ktans/">
         
-        <div>
-          
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Ктаны</h4>
-          <p>Ктаны живут на Дрожащих Берегах и известны как рудокопы и кузнецы. Среди Вольных народов справочник выделяет их за мастерство работы с рудой и металлом.</p>
+          <p class="card-summary">Ктаны живут на Дрожащих Берегах и известны как рудокопы и кузнецы. Среди Вольных народов справочник выделяет их за мастерство работы с рудой и металлом.</p>
         </div>
       </a>
     
-      <a class="card" href="/lemeya/">
+      <a class="card" data-catalog-card href="/lemeya/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/lemeya-hero.webp" alt="Следопыт с длинным луком на краю леса над морем" width="1800" height="600" style="object-position: 87% 57%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Государства</p>
           <h4>Лемейское королевство</h4>
-          <p>Лемея занимает небольшой лесистый полуостров на побережье Западных Королевств, между Тевьером и плодородной Речной долиной. Земли, пригодной для пашни и…</p>
+          <p class="card-summary">Лемея занимает небольшой лесистый полуостров на побережье Западных Королевств, между Тевьером и плодородной Речной долиной. Земли, пригодной для пашни и…</p>
         </div>
       </a>
     
-      <a class="card" href="/lemeyans/">
+      <a class="card" data-catalog-card href="/lemeyans/">
         
-        <div>
-          
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Лемейцы</h4>
-          <p>Лемейцы, народ лесного королевства, славятся лучниками и следопытами. Их искусство выросло из жизни в лесу и бережного отношения к дичи.</p>
+          <p class="card-summary">Лемейцы, народ лесного королевства, славятся лучниками и следопытами. Их искусство выросло из жизни в лесу и бережного отношения к дичи.</p>
         </div>
       </a>
     
-      <a class="card" href="/light-elves/">
+      <a class="card" data-catalog-card href="/light-elves/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/light-elves-hero.webp" alt="Два светлых эльфа у лесного ручья: лучник и волшебница с зелёными чарами" width="1800" height="600" style="object-position: 76% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Светлые эльфы</h4>
-          <p>Светлые эльфы живут в древних рощах, чтут Янаю и хранят предания Белой эпохи. Среди людей они появляются редко.</p>
+          <p class="card-summary">Светлые эльфы живут в древних рощах, чтут Янаю и хранят предания Белой эпохи. Среди людей они появляются редко.</p>
         </div>
       </a>
     
-      <a class="card" href="/liidania/">
+      <a class="card" data-catalog-card href="/liidania/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/liidania.webp" alt="Городские стены и освещённые храмы на холме" width="1800" height="600" style="object-position: 75% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Государства</p>
           <h4>Лиидания</h4>
-          <p>Королевство, где вера в Единого стала основой власти. Его столица Риван привлекает торговцев и паломников.</p>
+          <p class="card-summary">Королевство, где вера в Единого стала основой власти. Его столица Риван привлекает торговцев и паломников.</p>
         </div>
       </a>
     
-      <a class="card" href="/liidanians/">
+      <a class="card" data-catalog-card href="/liidanians/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/liidanians-hero.webp" alt="Путники разговаривают под каменной аркой над мокрой мостовой" width="1800" height="600" style="object-position: 76% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Лииданийцы</h4>
-          <p>Лииданийцы живут в королевстве, где власть короны опирается на духовенство. В Риван идут купцы и паломники, а о том, что можно сказать вслух, здесь часто…</p>
+          <p class="card-summary">Лииданийцы живут в королевстве, где власть короны опирается на духовенство. В Риван идут купцы и паломники, а о том, что можно сказать вслух, здесь часто…</p>
         </div>
       </a>
     
-      <a class="card" href="/lurts/">
+      <a class="card" data-catalog-card href="/lurts/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/lurts-hero.webp" alt="Мастерская с шестернями и двое мастеров у верстака" width="1800" height="600" style="object-position: 78% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Лурты</h4>
-          <p>Лурты селятся в больших городах, где их можно встретить за прилавком, в казначействе и у верстака. Их мастера знают устройство сложных машин и берегут…</p>
+          <p class="card-summary">Лурты селятся в больших городах, где их можно встретить за прилавком, в казначействе и у верстака. Их мастера знают устройство сложных машин и берегут…</p>
         </div>
       </a>
     
-      <a class="card" href="/mixed-heritage/">
+      <a class="card" data-catalog-card href="/mixed-heritage/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/mixed-heritage-hero.webp" alt="Воин в кольчуге и музыкантка с лютней на сумеречной городской площади" width="1800" height="600" style="object-position: 77% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Полукровки</h4>
-          <p>Так справочник называет потомков двух разных народов, например полуэльфов и полуорков. У них нет набора черт, общего для всех: сочетания различаются.</p>
+          <p class="card-summary">Так справочник называет потомков двух разных народов, например полуэльфов и полуорков. У них нет набора черт, общего для всех: сочетания различаются.</p>
         </div>
       </a>
     
-      <a class="card" href="/northerners/">
+      <a class="card" data-catalog-card href="/northerners/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/northfolk.webp" alt="Охотник присел на снегу на краю северного леса" width="1800" height="600" style="object-position: 76% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Северяне</h4>
-          <p>Люди Йаалы, для которых верность роду и умение выживать в глуши определяют повседневную жизнь.</p>
+          <p class="card-summary">Люди Йаалы, для которых верность роду и умение выживать в глуши определяют повседневную жизнь.</p>
         </div>
       </a>
     
-      <a class="card" href="/obsids/">
+      <a class="card" data-catalog-card href="/obsids/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/obsids-d001.webp" alt="Двое путников на каменной набережной у фонарей" width="1800" height="600" style="object-position: 81% 8%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Обсиды</h4>
-          <p>Народ, впервые встреченный людьми в Антаре во второй половине Красной эпохи. После гонений многие обсиды расселились по Западным Королевствам.</p>
+          <p class="card-summary">Народ, впервые встреченный людьми в Антаре во второй половине Красной эпохи. После гонений многие обсиды расселились по Западным Королевствам.</p>
         </div>
       </a>
     
-      <a class="card" href="/orcs/">
+      <a class="card" data-catalog-card href="/orcs/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/orcs-hero.webp" alt="Орки у костра возле шатров в степи" width="1800" height="600" style="object-position: 79% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Орки</h4>
-          <p>Орки живут племенами. Одни привыкли брать добычу набегом, другие растят охотников, чтут духов или держат щиты ради защиты своих.</p>
+          <p class="card-summary">Орки живут племенами. Одни привыкли брать добычу набегом, другие растят охотников, чтут духов или держат щиты ради защиты своих.</p>
         </div>
       </a>
     
-      <a class="card" href="/rings-guild/">
+      <a class="card" data-catalog-card href="/rings-guild/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/rings-guild.webp" alt="Красный минерал, книга и фонарь у входа в рудник" width="1800" height="600" style="object-position: 76% 45%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Организации</p>
           <h4>Гильдия Колец и аркнит</h4>
-          <p>Крупнейшая торговая корпорация севера получила большую часть аркнитовых рудников после Войны Самоцветов. Через несколько десятилетий запасы камня почти иссякли.</p>
+          <p class="card-summary">Крупнейшая торговая корпорация севера получила большую часть аркнитовых рудников после Войны Самоцветов. Через несколько десятилетий запасы камня почти иссякли.</p>
         </div>
       </a>
     
-      <a class="card" href="/runtians/">
+      <a class="card" data-catalog-card href="/runtians/">
         
-        <div>
-          
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Рунтийцы</h4>
-          <p>Рунтийцы — степные всадники Рунты. Коневодство, верховая езда и почитание ветра определяют их уклад.</p>
+          <p class="card-summary">Рунтийцы — степные всадники Рунты. Коневодство, верховая езда и почитание ветра определяют их уклад.</p>
         </div>
       </a>
     
-      <a class="card" href="/sands-of-aylaro/">
+      <a class="card" data-catalog-card href="/sands-of-aylaro/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/sands-of-aylaro-hero.webp" alt="Ветер поднимает песок с гребней дюн Айларо" width="1800" height="600" style="object-position: 78% 42%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">География</p>
           <h4>Пески Айларо</h4>
-          <p>На востоке пески Айларо переходят в Великую Пустыню. С краем связаны и оживлённая столица, и предания о местах, которые не найти по одной только карте.</p>
+          <p class="card-summary">На востоке пески Айларо переходят в Великую Пустыню. С краем связаны и оживлённая столица, и предания о местах, которые не найти по одной только карте.</p>
         </div>
       </a>
     
-      <a class="card" href="/skhokka-worship/">
+      <a class="card" data-catalog-card href="/skhokka-worship/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/skhokka.webp" alt="Лунный свет над морем и волной у скал" width="1800" height="600" style="object-position: 71% 53%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Культура</p>
           <h4>Почитание Схокки</h4>
-          <p>Как к Владыке Вод обращаются лекари и купцы, что значит его печать и с какими словами к нему обращаются.</p>
+          <p class="card-summary">Как к Владыке Вод обращаются лекари и купцы, что значит его печать и с какими словами к нему обращаются.</p>
         </div>
       </a>
     
-      <a class="card" href="/southerners/">
+      <a class="card" data-catalog-card href="/southerners/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/southerners.webp" alt="Двое путников под аркой на фоне пустынной дороги" width="1800" height="600" style="object-position: 75% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Южане и Айларийский халифат</h4>
-          <p>Южные народы Пределья, их караванные дороги, науки и магия. Эффос — столица Айларийского халифата и торговый узел юга.</p>
+          <p class="card-summary">Южные народы Пределья, их караванные дороги, науки и магия. Эффос — столица Айларийского халифата и торговый узел юга.</p>
         </div>
       </a>
     
-      <a class="card" href="/takkhari/">
+      <a class="card" data-catalog-card href="/takkhari/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/takkhari-hero.webp" alt="Двое путников смотрят на речную долину на закате" width="1800" height="600" style="object-position: 78% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Такхари и Межречье</h4>
-          <p>Такхари живут между двумя реками, там, где пески Айларо переходят в Великую Пустыню. Они отстояли свою землю у халифов и до сих пор держат границу настороже.</p>
+          <p class="card-summary">Такхари живут между двумя реками, там, где пески Айларо переходят в Великую Пустыню. Они отстояли свою землю у халифов и до сих пор держат границу настороже.</p>
         </div>
       </a>
     
-      <a class="card" href="/tever/">
+      <a class="card" data-catalog-card href="/tever/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/tever-hero.webp" alt="Весы и золотые монеты на столе на фоне гор" width="1800" height="600" style="object-position: 87% 61%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Государства</p>
           <h4>Тевьер</h4>
-          <p>Тевьер — небольшое королевство на краю Западных Королевств. Соседство с золотыми шахтами Звенящего Кряжа и размах его банков делают его влиятельнее, чем…</p>
+          <p class="card-summary">Тевьер — небольшое королевство на краю Западных Королевств. Соседство с золотыми шахтами Звенящего Кряжа и размах его банков делают его влиятельнее, чем…</p>
         </div>
       </a>
     
-      <a class="card" href="/teyrman/">
+      <a class="card" data-catalog-card href="/teyrman/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/teyrman-hero.webp" alt="Крутая горная тропа ведёт к каменным домам Тейрмана" width="1800" height="600" style="object-position: 82% 41%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">География</p>
           <h4>Тейрман</h4>
-          <p>Тейрман — небольшой городок на западе Осмера, среди высоких гор. К нему ведут крутые тропы. Старое поселение описывают то как монастырь, то как крепость, но…</p>
+          <p class="card-summary">Тейрман — небольшой городок на западе Осмера, среди высоких гор. К нему ведут крутые тропы. Старое поселение описывают то как монастырь, то как крепость, но…</p>
         </div>
       </a>
     
-      <a class="card" href="/vikars/">
+      <a class="card" data-catalog-card href="/vikars/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/vikars-hero.webp" alt="Два звероподобных викара в лесной чаще: один у корней, другая с зелёными чарами; над ними сова" width="1800" height="600" style="object-position: 92% 0%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Народы</p>
           <h4>Викары</h4>
-          <p>Викары живут закрытыми общинами в лесной глуши. Острые чувства и звериные черты у них сочетаются с осторожностью к чужакам и любопытством к тому, что лежит…</p>
+          <p class="card-summary">Викары живут закрытыми общинами в лесной глуши. Острые чувства и звериные черты у них сочетаются с осторожностью к чужакам и любопытством к тому, что лежит…</p>
         </div>
       </a>
     
-      <a class="card" href="/western-kingdoms/">
+      <a class="card" data-catalog-card href="/western-kingdoms/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/western-kingdoms-hero.webp" alt="Извилистая дорога среди полей и зелёных холмов Западных Королевств" width="1800" height="600" style="object-position: 82% 51%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">География</p>
           <h4>Западные Королевства</h4>
-          <p>Западные Королевства занимают обширный плодородный материк на юго-западе Пределья. К востоку от него лежит Этеран.</p>
+          <p class="card-summary">Западные Королевства занимают обширный плодородный материк на юго-западе Пределья. К востоку от него лежит Этеран.</p>
         </div>
       </a>
     
-      <a class="card" href="/white-shore/">
+      <a class="card" data-catalog-card href="/white-shore/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/white-shore-hero.webp" alt="Маленький причал и каменные дома Белого Берега среди скал и рифов" width="1800" height="600" style="object-position: 85% 44%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">География</p>
           <h4>Белый Берег</h4>
-          <p>Белый Берег — небольшой порт провинции Аркнейяр. Он спрятан среди скал, в стороне от морских путей и сухопутных торговых трактов.</p>
+          <p class="card-summary">Белый Берег — небольшой порт провинции Аркнейяр. Он спрятан среди скал, в стороне от морских путей и сухопутных торговых трактов.</p>
         </div>
       </a>
     
-      <a class="card" href="/yaala/">
+      <a class="card" data-catalog-card href="/yaala/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/yaala.webp" alt="Заснеженная долина с поселением и горами на закате" width="1800" height="600" style="object-position: 74% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">География</p>
           <h4>Йаала</h4>
-          <p>Северо-восточный материк со снежными горами, тундрой и общинами, связанными торговыми дорогами.</p>
+          <p class="card-summary">Северо-восточный материк со снежными горами, тундрой и общинами, связанными торговыми дорогами.</p>
         </div>
       </a>
     
@@ -508,93 +576,113 @@
     <h3 id="catalog-beliefs-title">Боги и верования</h3>
     <div class="cards">
     
-      <a class="card" href="/agnis/">
+      <a class="card" data-catalog-card href="/agnis/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/agnis.webp" alt="Раскалённый меч в каменной чаше с огнём" width="1800" height="600" style="object-position: 74% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Верования</p>
           <h4>Агнис</h4>
-          <p>Владыка Огня и Хозяин Битв</p>
+          <p class="card-summary">Владыка Огня и Хозяин Битв</p>
         </div>
       </a>
     
-      <a class="card" href="/eight-and-one/">
+      <a class="card" data-catalog-card href="/eight-and-one/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/faiths.webp" alt="Каменное святилище на холме над городом в сумерках" width="1800" height="600" style="object-position: 78% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Верования</p>
           <h4>Восьмёрка и Единый</h4>
-          <p>В середине Красной эпохи вера в Единого распространилась по Пределью. В Лиидании почитателей Восьми преследовали, а по Пределью сохранились их культы и…</p>
+          <p class="card-summary">В середине Красной эпохи вера в Единого распространилась по Пределью. В Лиидании почитателей Восьми преследовали, а по Пределью сохранились их культы и…</p>
         </div>
       </a>
     
-      <a class="card" href="/etuana/">
+      <a class="card" data-catalog-card href="/etuana/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/etuana.webp" alt="Тёмное зеркало в каменной арке среди ночного леса" width="1800" height="600" style="object-position: 75% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Верования</p>
           <h4>Этуана</h4>
-          <p>Владычица теней</p>
+          <p class="card-summary">Владычица теней</p>
         </div>
       </a>
     
-      <a class="card" href="/kiff/">
+      <a class="card" data-catalog-card href="/kiff/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/kiff-hero.webp" alt="Гладкий камень и его отражение в неподвижной тёмной воде" width="1800" height="600" style="object-position: 92% 61%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Верования</p>
           <h4>Кифф</h4>
-          <p>Киффа чтят как хранителя равновесия и покоя мёртвых. Его имя известно из рассказа о почитании Восьми Богов, но место среди Старших и Младших не установлено.…</p>
+          <p class="card-summary">Киффа чтят как хранителя равновесия и покоя мёртвых. Его имя известно из рассказа о почитании Восьми Богов, но место среди Старших и Младших не установлено.…</p>
         </div>
       </a>
     
-      <a class="card" href="/pantheon/">
+      <a class="card" data-catalog-card href="/pantheon/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/pantheon.webp" alt="Колоннады горного святилища над долиной в тумане" width="1800" height="600" style="object-position: 75% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Верования</p>
           <h4>Пантеон Восьми Богов</h4>
-          <p>Старшие Боги и их многочисленные потомки, которых чтят в Пределье. Их жизнь связана с верой смертных.</p>
+          <p class="card-summary">Старшие Боги и их многочисленные потомки, которых чтят в Пределье. Их жизнь связана с верой смертных.</p>
         </div>
       </a>
     
-      <a class="card" href="/skhokka/">
+      <a class="card" data-catalog-card href="/skhokka/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/skhokka.webp" alt="Лунный свет над морем и волной у скал" width="1800" height="600" style="object-position: 71% 53%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Верования</p>
           <h4>Схокка</h4>
-          <p>Владыка Вод</p>
+          <p class="card-summary">Владыка Вод</p>
         </div>
       </a>
     
-      <a class="card" href="/tuuline/">
+      <a class="card" data-catalog-card href="/tuuline/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/tuuline-hero.webp" alt="Крылоподобный просвет в грозовых облаках над степью" width="1800" height="600" style="object-position: 94% 41%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Верования</p>
           <h4>Туулине</h4>
-          <p>Туулине — крылатая властительница ветров и бурь. Среди Старших Богов её называют рядом со Схоккой, Янаей и Агнисом. P015 P133</p>
+          <p class="card-summary">Туулине — крылатая властительница ветров и бурь. Среди Старших Богов её называют рядом со Схоккой, Янаей и Агнисом. P015 P133</p>
         </div>
       </a>
     
-      <a class="card" href="/unified-church/">
+      <a class="card" data-catalog-card href="/unified-church/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/church.webp" alt="Высокие своды собора и свет из стрельчатых окон" width="1800" height="600" style="object-position: 75% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Верования</p>
           <h4>Единая Церковь</h4>
-          <p>Вера в Единого широко распространилась в Красную эпоху. В Лиидании она стала основой государственной власти.</p>
+          <p class="card-summary">Вера в Единого широко распространилась в Красную эпоху. В Лиидании она стала основой государственной власти.</p>
         </div>
       </a>
     
-      <a class="card" href="/vellora-worship/">
+      <a class="card" data-catalog-card href="/vellora-worship/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/vellora-worship-hero.webp" alt="Освещённая солнцем скалистая гора над лесистой долиной" width="1800" height="600" style="object-position: 90% 44%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Верования</p>
           <h4>Почитание Веллоры</h4>
-          <p>В Лорендейле и окрестностях Веллору чтили как защитницу долины. Предание о ней связано со священной горой, которую местные называют Курганом. P048</p>
+          <p class="card-summary">В Лорендейле и окрестностях Веллору чтили как защитницу долины. Предание о ней связано со священной горой, которую местные называют Курганом. P048</p>
         </div>
       </a>
     
-      <a class="card" href="/yanaya/">
+      <a class="card" data-catalog-card href="/yanaya/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/yanaya.webp" alt="Лесной ручей у покрытых мхом камней" width="1800" height="600" style="object-position: 76% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Верования</p>
           <h4>Яная</h4>
-          <p>Мать всего живого</p>
+          <p class="card-summary">Мать всего живого</p>
         </div>
       </a>
     
@@ -605,57 +693,69 @@
     <h3 id="catalog-stories-title">История и предания</h3>
     <div class="cards">
     
-      <a class="card" href="/age-of-dragons/">
+      <a class="card" data-catalog-card href="/age-of-dragons/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/age-of-dragons-hero.webp" alt="Дракон летит над каменным городом на закате" width="1800" height="600" style="object-position: 84% 32%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">История</p>
           <h4>Расцвет и упадок драконов</h4>
-          <p>В разгар Красной эпохи драконы строили города и правили целыми народами. Теперь их почти не встречают, но летопись не считает их вымершими. P030 P031</p>
+          <p class="card-summary">В разгар Красной эпохи драконы строили города и правили целыми народами. Теперь их почти не встречают, но летопись не считает их вымершими. P030 P031</p>
         </div>
       </a>
     
-      <a class="card" href="/eras/">
+      <a class="card" data-catalog-card href="/eras/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/eras.webp" alt="Каменная плита, шлем и паровая машина на одном столе" width="1800" height="600" style="object-position: 75% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Мир</p>
           <h4>Эпохи Пределья</h4>
-          <p>Что известно о Белой, Красной и Чёрной эпохах — от тайн Кьеллы и войн Красной эпохи до паровых машин индустриального Антара.</p>
+          <p class="card-summary">Что известно о Белой, Красной и Чёрной эпохах — от тайн Кьеллы и войн Красной эпохи до паровых машин индустриального Антара.</p>
         </div>
       </a>
     
-      <a class="card" href="/gem-war/">
+      <a class="card" data-catalog-card href="/gem-war/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/gem-war.webp" alt="Две группы путников встретились в заснеженном горном ущелье" width="1800" height="600" style="object-position: 75% 30%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">История</p>
           <h4>Война Самоцветов</h4>
-          <p>Война кланов Донунхейма с королевствами Йаалы закончилась шатким перемирием. Гномы уступили часть земель, а большая часть аркнитовых рудников досталась…</p>
+          <p class="card-summary">Война кланов Донунхейма с королевствами Йаалы закончилась шатким перемирием. Гномы уступили часть земель, а большая часть аркнитовых рудников досталась…</p>
         </div>
       </a>
     
-      <a class="card" href="/late-red-age/">
+      <a class="card" data-catalog-card href="/late-red-age/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/late-red-age-hero.webp" alt="Фонарь горит на пороге дома с открытой дверью, дорога спускается в сумеречную долину" width="1800" height="600" style="object-position: 78% 56%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">История</p>
           <h4>Закат Красной эпохи</h4>
-          <p>На закате Красной эпохи борьба за земли, растущее влияние Единой Церкви и распространение скверны меняли жизнь Пределья. Точные даты и порядок этих событий…</p>
+          <p class="card-summary">На закате Красной эпохи борьба за земли, растущее влияние Единой Церкви и распространение скверны меняли жизнь Пределья. Точные даты и порядок этих событий…</p>
         </div>
       </a>
     
-      <a class="card" href="/lazarus-chalice/">
+      <a class="card" data-catalog-card href="/lazarus-chalice/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/lazarus-chalice-hero.webp" alt="Тёмная чаша и фонарь на каменном столе у арки" width="1800" height="600" style="object-position: 78% 50%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Артефакты</p>
           <h4>Чаша Лазаря и сказание о Гарбьорне</h4>
-          <p>По сказанию, воин Гарбьорн испил из Чаши Лазаря и обрёл вечную жизнь ценой рассудка. С тех пор в песках Айларо ищут и город, где закончился его путь, и…</p>
+          <p class="card-summary">По сказанию, воин Гарбьорн испил из Чаши Лазаря и обрёл вечную жизнь ценой рассудка. С тех пор в песках Айларо ищут и город, где закончился его путь, и…</p>
         </div>
       </a>
     
-      <a class="card" href="/worlds/">
+      <a class="card" data-catalog-card href="/worlds/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/worlds-hero.webp" alt="Светящийся туман отражается в тёмной воде" width="1800" height="600" style="object-position: 80% 45%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Мир</p>
           <h4>Миры и переходы</h4>
-          <p>Пределье в рассказах называют миром смертных. Иные миры известны по преданиям и отдельным свидетельствам, но единой карты этих миров нет.</p>
+          <p class="card-summary">Пределье в рассказах называют миром смертных. Иные миры известны по преданиям и отдельным свидетельствам, но единой карты этих миров нет.</p>
         </div>
       </a>
     
@@ -666,30 +766,32 @@
     <h3 id="catalog-game-title">За игровым столом</h3>
     <div class="cards">
     
-      <a class="card" href="/hilda/">
+      <a class="card" data-catalog-card href="/hilda/">
         
-        <div>
-          
+          <img data-catalog-cover src="/media/hilda.webp" alt="Женщина с косами сидит за столом в каменном зале" width="1800" height="600" style="object-position: 80% 28%" loading="lazy" decoding="async">
+        
+        <div class="card-copy">
+          <p class="label">Персонажи</p>
           <h4>Хильда</h4>
-          <p>После убийства отца Хильда сумела остановить вспышку вражды. Позже она правила гномами под горами.</p>
+          <p class="card-summary">После убийства отца Хильда сумела остановить вспышку вражды. Позже она правила гномами под горами.</p>
         </div>
       </a>
     
-      <a class="card" href="/parties/49-fingers/" data-search-terms="Торрстейн Дракс Разрушитель Зизу Аль-мани Рейнара Брат Мартен">
+      <a class="card" data-catalog-card href="/parties/49-fingers/" data-search-terms="Торрстейн Дракс Разрушитель Зизу Аль-мани Рейнара Брат Мартен">
         
-        <div>
+        <div class="card-copy">
           <p class="label">Команда игроков</p>
           <h4>Банда 49 пальцев</h4>
-          <p>Пять странников Пределья: охотник, бугай, плутовка, чародейка и жрец.</p>
+          <p class="card-summary">Пять странников Пределья: охотник, бугай, плутовка, чародейка и жрец.</p>
         </div>
       </a>
     
-      <a class="card" href="/talents/">
+      <a class="card" data-catalog-card href="/talents/">
         
-        <div>
+        <div class="card-copy">
           <p class="label">Правила</p>
           <h4>Таланты</h4>
-          <p>Справочник талантов Тысячи Странствий: требования и эффекты по документу «Данжены — Таланты». Помета «требование не указано» означает, что в источнике порог…</p>
+          <p class="card-summary">Справочник талантов Тысячи Странствий: требования и эффекты по документу «Данжены — Таланты». Помета «требование не указано» означает, что в источнике порог…</p>
         </div>
       </a>
     

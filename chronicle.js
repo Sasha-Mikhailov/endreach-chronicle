@@ -11,7 +11,9 @@ if (catalog) {
     search.hidden = false;
     const entries = cards.map(card => [card, normalize(`${card.textContent} ${card.dataset.searchTerms || ""}`)]);
     function filterCards() {
-      const words = normalize(search.value).split(" ");
+      const query = normalize(search.value);
+      const words = query.split(" ");
+      catalog.dataset.mode = query ? "records" : "atlas";
       let count = 0;
       for (const [card, text] of entries) {
         card.hidden = !words.every(word => text.includes(word));
@@ -19,7 +21,7 @@ if (catalog) {
       }
       for (const group of groups) group.hidden = !group.querySelector(".card:not([hidden])");
       statusLine.textContent = !count ? "Ничего не найдено. Измените запрос."
-        : search.value ? `Найдено статей: ${count}` : "";
+        : query ? `Найдено статей: ${count}` : "";
     }
     search.addEventListener("input", filterCards);
     for (const shelf of document.querySelectorAll("[data-catalog-shelf]")) {
