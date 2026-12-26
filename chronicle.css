@@ -213,11 +213,56 @@ input::placeholder { color: var(--muted); }
 .talent-stat-group { min-width: 0; border: 0; padding: 0; margin: 0; }
 .talent-stat-group legend { padding: 0; color: var(--gold); font-weight: 600; }
 .talent-filters .talent-filter-hint { color: var(--muted); font-size: .85rem; margin: .15rem 0 0; }
-.talent-stat-options { display: flex; flex-wrap: wrap; gap: 0 .85rem; }
-.talent-stat-options label { display: inline-flex; align-items: center; gap: .4rem; min-height: 2.75rem; min-width: 0; color: var(--muted); cursor: pointer; }
+.talent-stat-options {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .45rem .5rem;
+  margin-top: .25rem;
+}
+.talent-stat-options label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: .35rem;
+  min-height: 2.75rem;
+  min-width: 0;
+  padding: .3rem .45rem;
+  border-bottom: 2px solid transparent;
+  color: var(--gold);
+  font: 700 1rem/1.35 var(--serif);
+  text-transform: lowercase;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
 .talent-stat-options input[type="checkbox"] { width: 1.05rem; height: 1.05rem; flex: none; padding: 0; margin: 0; accent-color: var(--gold); }
-.talent-stat-options label:has(input:checked) { color: var(--ink); }
-.talent-stat-options label:hover { color: var(--ink); }
+@supports selector(label:has(input:checked)) {
+  .talent-stat-options label { position: relative; }
+  .talent-stat-options input[type="checkbox"] {
+    position: absolute;
+    inset-inline-start: 50%;
+    inset-block-start: 50%;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .talent-stat-options label:has(input:checked) {
+    background: #d3b57f18;
+    border-bottom-color: var(--gold);
+  }
+  .talent-stat-options label:not(:has(input:checked)):hover { background: #d3b57f0b; }
+  .talent-stat-options label:has(input:focus-visible) { outline: 2px solid var(--gold); outline-offset: 2px; }
+  @media (forced-colors: active) {
+    .talent-stat-options input[type="checkbox"] { position: static; width: 1.05rem; height: 1.05rem; overflow: visible; clip-path: none; }
+    .talent-stat-options label:has(input:checked) { background: Canvas; border-bottom-color: Highlight; }
+    .talent-stat-options label:has(input:focus-visible) { outline-color: Highlight; }
+  }
+}
+@media (max-width: 40rem) {
+  .talent-stat-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 .talent-filters p { margin: 0; }
 .talent-filter-count, .talent-filters [data-talent-status]:has([data-talent-notice]:empty) {
   position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
