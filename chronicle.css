@@ -209,10 +209,11 @@ input::placeholder { color: var(--muted); }
 }
 
 .talent-filters { font: .95rem/1.45 var(--sans); margin-bottom: .65rem; }
-.talent-filters[hidden], .talent-table tr[hidden] { display: none; }
+.talent-filters[hidden], .talent-direction-group[hidden], .talent-table tr[hidden] { display: none; }
 .talent-stat-group { min-width: 0; border: 0; padding: 0; margin: 0; }
+.talent-stat-group + .talent-stat-group { margin-top: 1.15rem; }
 .talent-stat-group legend { padding: 0; color: var(--gold); font: 600 1.25rem/1.3 var(--sans); }
-.talent-filters .talent-filter-hint { color: var(--muted); font-size: .85rem; margin: .2rem 0 0; }
+.talent-filters .talent-filter-hint { color: var(--muted); font-size: .85rem; margin: .55rem 0 0; }
 .talent-stat-options {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -228,7 +229,7 @@ input::placeholder { color: var(--muted); }
   min-height: 2.75rem;
   min-width: 0;
   padding: .3rem .45rem;
-  border: 1px solid #78664b;
+  border: 1px solid #78664b80;
   border-radius: .35rem;
   color: var(--gold);
   font: 700 1rem/1.35 var(--serif);
@@ -236,6 +237,8 @@ input::placeholder { color: var(--muted); }
   overflow-wrap: anywhere;
   cursor: pointer;
 }
+.talent-stat-options--compact { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+.talent-stat-options--compact label { color: var(--muted); font-size: .9375rem; text-transform: uppercase; }
 .talent-stat-options input[type="checkbox"] { width: 1.05rem; height: 1.05rem; flex: none; padding: 0; margin: 0; accent-color: var(--gold); }
 @supports selector(label:has(input:checked)) {
   .talent-stat-options label { position: relative; }
@@ -250,6 +253,7 @@ input::placeholder { color: var(--muted); }
     white-space: nowrap;
   }
   .talent-stat-options label:has(input:checked) {
+    color: var(--gold);
     background: #d3b57f18;
     border-color: var(--gold);
     box-shadow: inset 0 -1px 0 var(--gold);
@@ -257,13 +261,23 @@ input::placeholder { color: var(--muted); }
   .talent-stat-options label:not(:has(input:checked)):hover { background: #d3b57f0b; border-color: #a68e60; }
   .talent-stat-options label:has(input:focus-visible) { outline: 2px solid var(--gold); outline-offset: 2px; }
   @media (forced-colors: active) {
+    .talent-stat-options label { border-color: CanvasText; }
     .talent-stat-options input[type="checkbox"] { position: static; width: 1.05rem; height: 1.05rem; overflow: visible; clip-path: none; }
     .talent-stat-options label:has(input:checked) { background: Canvas; border-color: Highlight; box-shadow: none; }
     .talent-stat-options label:has(input:focus-visible) { outline-color: Highlight; }
   }
 }
+@media (prefers-contrast: more) and (forced-colors: none) {
+  .talent-stat-options label { border-color: #78664b; }
+  .talent-stat-options label:has(input:checked) { border-color: var(--gold); }
+}
 @media (max-width: 40rem) {
   .talent-stat-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .talent-stat-options--compact { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .talent-stat-options--compact label { padding-inline: .2rem; }
+}
+@media (max-width: 40rem) and (forced-colors: active) {
+  .talent-stat-options--compact { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 .talent-filters p { margin: 0; }
 .talent-filter-count, .talent-filters [data-talent-status]:has([data-talent-notice]:empty) {

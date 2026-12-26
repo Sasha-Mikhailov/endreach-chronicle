@@ -62,430 +62,452 @@
   <div class="talent-filters" data-talent-filters hidden>
     <fieldset class="talent-stat-group">
       <legend>Характеристики</legend>
-      <p class="talent-filter-hint">Без выбора — все таланты.</p>
-      <div class="talent-stat-options">
+      <div class="talent-stat-options talent-stat-options--compact">
         
-        <label><input type="checkbox" value="СИЛ" data-talent-stat-checkbox> Сила</label>
+        <label title="Сила"><input type="checkbox" value="СИЛ" data-talent-stat-checkbox aria-label="СИЛ — Сила"> СИЛ</label>
         
-        <label><input type="checkbox" value="ЛВК" data-talent-stat-checkbox> Ловкость</label>
+        <label title="Ловкость"><input type="checkbox" value="ЛВК" data-talent-stat-checkbox aria-label="ЛВК — Ловкость"> ЛВК</label>
         
-        <label><input type="checkbox" value="ВНС" data-talent-stat-checkbox> Выносливость</label>
+        <label title="Выносливость"><input type="checkbox" value="ВНС" data-talent-stat-checkbox aria-label="ВНС — Выносливость"> ВНС</label>
         
-        <label><input type="checkbox" value="ИНТ" data-talent-stat-checkbox> Интеллект</label>
+        <label title="Интеллект"><input type="checkbox" value="ИНТ" data-talent-stat-checkbox aria-label="ИНТ — Интеллект"> ИНТ</label>
         
-        <label><input type="checkbox" value="ВОЛ" data-talent-stat-checkbox> Воля</label>
+        <label title="Воля"><input type="checkbox" value="ВОЛ" data-talent-stat-checkbox aria-label="ВОЛ — Воля"> ВОЛ</label>
         
-        <label><input type="checkbox" value="ХАР" data-talent-stat-checkbox> Харизма</label>
+        <label title="Харизма"><input type="checkbox" value="ХАР" data-talent-stat-checkbox aria-label="ХАР — Харизма"> ХАР</label>
         
-        <label><input type="checkbox" value="МАГ" data-talent-stat-checkbox> Магия</label>
+        <label title="Магия"><input type="checkbox" value="МАГ" data-talent-stat-checkbox aria-label="МАГ — Магия"> МАГ</label>
         
-        <label><input type="checkbox" value="ВСП" data-talent-stat-checkbox> Восприятие</label>
+        <label title="Восприятие"><input type="checkbox" value="ВСП" data-talent-stat-checkbox aria-label="ВСП — Восприятие"> ВСП</label>
         
       </div>
     </fieldset>
-    <p role="status" data-talent-status><span class="talent-filter-count" data-talent-count></span><span data-talent-notice></span></p>
+    <fieldset class="talent-stat-group talent-direction-group" data-talent-direction-group hidden>
+      <legend>Направление</legend>
+      <div class="talent-stat-options">
+        
+        <label><input type="checkbox" value="combat" data-talent-direction-checkbox> бой</label>
+        
+        <label><input type="checkbox" value="survival" data-talent-direction-checkbox> выживание</label>
+        
+        <label><input type="checkbox" value="magic-faith" data-talent-direction-checkbox> магия и вера</label>
+        
+        <label><input type="checkbox" value="exploration" data-talent-direction-checkbox> исследование</label>
+        
+        <label><input type="checkbox" value="social" data-talent-direction-checkbox> общение</label>
+        
+        <label><input type="checkbox" value="support" data-talent-direction-checkbox> поддержка</label>
+        
+        <label><input type="checkbox" value="knowledge-craft" data-talent-direction-checkbox> знания и ремесло</label>
+        
+        <label><input type="checkbox" value="universal" data-talent-direction-checkbox> общие</label>
+        
+      </div>
+    </fieldset>
+    <p class="talent-filter-hint">Без выбора — все таланты.</p>
+    <p role="status" data-talent-status><span class="talent-filter-count" data-talent-count></span> <span data-talent-notice></span></p>
   </div>
   <table class="talent-table" aria-label="Таланты">
     <thead><tr><th scope="col">Название</th><th scope="col">Требование</th><th scope="col">Эффект</th></tr></thead>
     <tbody>
       
-      <tr id="tal-002" data-talent-row data-stat="">
+      <tr id="tal-002" data-talent-row data-stat="" data-directions="magic-faith knowledge-craft">
         <th scope="row"><a href="#tal-002" data-talent-name>Аккуратность</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>Переброс проверки при изготовлении предмета. Шанс не потратить заряд артефакта.</td>
       </tr>
       
-      <tr id="tal-005" data-talent-row data-stat="">
+      <tr id="tal-005" data-talent-row data-stat="" data-directions="social">
         <th scope="row"><a href="#tal-005" data-talent-name>Артист</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>Способность играть на музыкальных инструментах, петь, слагать стихи, притворяться.</td>
       </tr>
       
-      <tr id="tal-006" data-talent-row data-stat="">
+      <tr id="tal-006" data-talent-row data-stat="" data-directions="survival">
         <th scope="row"><a href="#tal-006" data-talent-name>Атлетизм</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>+3 Хита. +1 Защита Тела. Герой обладает атлетическим телосложением.</td>
       </tr>
       
-      <tr id="tal-007" data-talent-row data-stat="">
+      <tr id="tal-007" data-talent-row data-stat="" data-directions="survival">
         <th scope="row"><a href="#tal-007" data-talent-name>Безобидный</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>Противник будет стараться не выбирать героя целью атаки.</td>
       </tr>
       
-      <tr id="tal-011" data-talent-row data-stat="">
+      <tr id="tal-011" data-talent-row data-stat="" data-directions="support">
         <th scope="row"><a href="#tal-011" data-talent-name>Верный друг</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>Герой выбирает союзника. Тот получает +1 ко всем проверкам, когда они действуют вместе.</td>
       </tr>
       
-      <tr id="tal-012" data-talent-row data-stat="">
+      <tr id="tal-012" data-talent-row data-stat="" data-directions="universal">
         <th scope="row"><a href="#tal-012" data-talent-name>Внезапное озарение</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>+2 очка Характеристик. Талант можно брать неограниченное число раз.</td>
       </tr>
       
-      <tr id="tal-014" data-talent-row data-stat="">
+      <tr id="tal-014" data-talent-row data-stat="" data-directions="combat exploration">
         <th scope="row"><a href="#tal-014" data-talent-name>Воспитанник улиц</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>Знание улиц. +1 урон от малого оружия ближнего боя (ножи, кулаки).</td>
       </tr>
       
-      <tr id="tal-021" data-talent-row data-stat="">
+      <tr id="tal-021" data-talent-row data-stat="" data-directions="combat support">
         <th scope="row"><a href="#tal-021" data-talent-name>Живая мишень</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>Враги будут стараться атаковать героя в первую очередь.</td>
       </tr>
       
-      <tr id="tal-024" data-talent-row data-stat="">
+      <tr id="tal-024" data-talent-row data-stat="" data-directions="social">
         <th scope="row"><a href="#tal-024" data-talent-name>Заядлый игрок</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>+1 ко всем проверкам в азартных играх, знание блефа и правил ставок.</td>
       </tr>
       
-      <tr id="tal-026" data-talent-row data-stat="">
+      <tr id="tal-026" data-talent-row data-stat="" data-directions="combat knowledge-craft">
         <th scope="row"><a href="#tal-026" data-talent-name>Знаток существ</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>+1 проверки, связанные с существами. Потратив раунд, герой может узнать слабое место.</td>
       </tr>
       
-      <tr id="tal-027" data-talent-row data-stat="">
+      <tr id="tal-027" data-talent-row data-stat="" data-directions="survival knowledge-craft">
         <th scope="row"><a href="#tal-027" data-talent-name>Знаток ядов</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>+2 сопротивление Яду и шансу избежать отравления. +1 бонус при работе с ядами.</td>
       </tr>
       
-      <tr id="tal-029" data-talent-row data-stat="">
+      <tr id="tal-029" data-talent-row data-stat="" data-directions="magic-faith">
         <th scope="row"><a href="#tal-029" data-talent-name>Избранный</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>Герой слышит голос выбранного божества и следует его указаниям.</td>
       </tr>
       
-      <tr id="tal-030" data-talent-row data-stat="">
+      <tr id="tal-030" data-talent-row data-stat="" data-directions="combat exploration">
         <th scope="row"><a href="#tal-030" data-talent-name>Интуиция</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>Герой всегда считается вооруженным и может предчувствовать опасность.</td>
       </tr>
       
-      <tr id="tal-033" data-talent-row data-stat="">
+      <tr id="tal-033" data-talent-row data-stat="" data-directions="exploration">
         <th scope="row"><a href="#tal-033" data-talent-name>Картограф</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>Ускоренное передвижение по карте. Бонус к открытию новых локаций.</td>
       </tr>
       
-      <tr id="tal-036" data-talent-row data-stat="">
+      <tr id="tal-036" data-talent-row data-stat="" data-directions="support knowledge-craft">
         <th scope="row"><a href="#tal-036" data-talent-name>Кулинар</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>Преимущество при готовке качественной еды. Фирменное блюдо, дающее больше бонусов.</td>
       </tr>
       
-      <tr id="tal-041" data-talent-row data-stat="">
+      <tr id="tal-041" data-talent-row data-stat="" data-directions="magic-faith">
         <th scope="row"><a href="#tal-041" data-talent-name>Магическая сила</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>Способность использовать заклинания.</td>
       </tr>
       
-      <tr id="tal-046" data-talent-row data-stat="">
+      <tr id="tal-046" data-talent-row data-stat="" data-directions="exploration">
         <th scope="row"><a href="#tal-046" data-talent-name>Обостренные чувства</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>+1 ко всем проверкам слуха, обоняния, осязания. Различает мельчайшие запахи и вкусы.</td>
       </tr>
       
-      <tr id="tal-047" data-talent-row data-stat="">
+      <tr id="tal-047" data-talent-row data-stat="" data-directions="knowledge-craft universal">
         <th scope="row"><a href="#tal-047" data-talent-name>Образованный</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>Дополнительно 1 очко навыка на каждом уровне. Знание естественных наук.</td>
       </tr>
       
-      <tr id="tal-048" data-talent-row data-stat="">
+      <tr id="tal-048" data-talent-row data-stat="" data-directions="universal">
         <th scope="row"><a href="#tal-048" data-talent-name>Одаренный</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>Герою легко даются изучения новых навыков. Получает больше доп.очков на навыки.</td>
       </tr>
       
-      <tr id="tal-050" data-talent-row data-stat="">
+      <tr id="tal-050" data-talent-row data-stat="" data-directions="combat survival">
         <th scope="row"><a href="#tal-050" data-talent-name>Пиромант</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>Герой обожает огонь. +1 к шансу поджога, +1 огненный урон. +2 сопротивление огню.</td>
       </tr>
       
-      <tr id="tal-056" data-talent-row data-stat="">
+      <tr id="tal-056" data-talent-row data-stat="" data-directions="magic-faith">
         <th scope="row"><a href="#tal-056" data-talent-name>Ритуалист</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>+1 большой и 2 малых ритуалов в день. Герой может перебросить проверку ритуала.</td>
       </tr>
       
-      <tr id="tal-057" data-talent-row data-stat="">
+      <tr id="tal-057" data-talent-row data-stat="" data-directions="magic-faith">
         <th scope="row"><a href="#tal-057" data-talent-name>Сила духа</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>+1 Мана за каждое значение ВОЛ. +1 Разум. Герой тверд характером и волей.</td>
       </tr>
       
-      <tr id="tal-060" data-talent-row data-stat="">
+      <tr id="tal-060" data-talent-row data-stat="" data-directions="knowledge-craft universal">
         <th scope="row"><a href="#tal-060" data-talent-name>Теоретик</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>Делает два любых навыка зависимыми от Интеллекта, давая теоретические знания.</td>
       </tr>
       
-      <tr id="tal-062" data-talent-row data-stat="">
+      <tr id="tal-062" data-talent-row data-stat="" data-directions="universal">
         <th scope="row"><a href="#tal-062" data-talent-name>Торопливый</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>-1 ОД на все неатакующие действия (выпить зелье, достать предмет из сумки и т.д.).</td>
       </tr>
       
-      <tr id="tal-063" data-talent-row data-stat="">
+      <tr id="tal-063" data-talent-row data-stat="" data-directions="combat knowledge-craft">
         <th scope="row"><a href="#tal-063" data-talent-name>Убийца чудовищ</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>+1 к Атакам и урону против больших созданий. +1 при поиске информации о чудищах.</td>
       </tr>
       
-      <tr id="tal-064" data-talent-row data-stat="">
+      <tr id="tal-064" data-talent-row data-stat="" data-directions="universal">
         <th scope="row"><a href="#tal-064" data-talent-name>Удачливый</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>Раз в день герой может перебросить любой бросок.</td>
       </tr>
       
-      <tr id="tal-066" data-talent-row data-stat="">
+      <tr id="tal-066" data-talent-row data-stat="" data-directions="social">
         <th scope="row"><a href="#tal-066" data-talent-name>Язык жестов</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>Влияние на зверей, дикарей и разумных созданий, говорящих на другом языке.</td>
       </tr>
       
-      <tr id="tal-067" data-talent-row data-stat="">
+      <tr id="tal-067" data-talent-row data-stat="" data-directions="social knowledge-craft">
         <th scope="row"><a href="#tal-067" data-talent-name>Языковед</a></th>
         <td><span class="talent-requirement-unknown" aria-hidden="true" title="Требование не указано">Не указано</span><span class="talent-requirement-unknown-full">Требование не указано</span></td>
         <td data-talent-effect>Знание дополнительного языка на каждом втором значение ИНТ.</td>
       </tr>
       
-      <tr id="tal-003" data-talent-row data-stat="ЛВК">
+      <tr id="tal-003" data-talent-row data-stat="ЛВК" data-directions="exploration">
         <th scope="row"><a href="#tal-003" data-talent-name>Акробат</a></th>
         <td>Ловкость 4</td>
         <td data-talent-effect>Герой невероятно гибок. Может проходить узкие пространства и в труднодоступные места.</td>
       </tr>
       
-      <tr id="tal-004" data-talent-row data-stat="ИНТ">
+      <tr id="tal-004" data-talent-row data-stat="ИНТ" data-directions="survival">
         <th scope="row"><a href="#tal-004" data-talent-name>Аллергия на магию</a></th>
         <td>Интеллект 4</td>
         <td data-talent-effect>На героя плохо действуют любые заклинания. +2 Магической защиты.</td>
       </tr>
       
-      <tr id="tal-008" data-talent-row data-stat="ВОЛ">
+      <tr id="tal-008" data-talent-row data-stat="ВОЛ" data-directions="magic-faith">
         <th scope="row"><a href="#tal-008" data-talent-name>Благословленный</a></th>
         <td>Воля 4</td>
         <td data-talent-effect>Герой чтит всех богов. Получает дополнительные эффекты при молитвах и подношениях.</td>
       </tr>
       
-      <tr id="tal-009" data-talent-row data-stat="СИЛ">
+      <tr id="tal-009" data-talent-row data-stat="СИЛ" data-directions="combat">
         <th scope="row"><a href="#tal-009" data-talent-name>Боевая ярость</a></th>
         <td>Сила 4</td>
         <td data-talent-effect>Нет штрафов за состояние в бою.</td>
       </tr>
       
-      <tr id="tal-013" data-talent-row data-stat="ВНС">
+      <tr id="tal-013" data-talent-row data-stat="ВНС" data-directions="combat universal">
         <th scope="row"><a href="#tal-013" data-talent-name>Волк-одиночка</a></th>
         <td>Выносливость 4</td>
         <td data-talent-effect>Бонус +1 ко всем проверкам, Атакам и урону, если герой действует один, без союзников.</td>
       </tr>
       
-      <tr id="tal-015" data-talent-row data-stat="ВОЛ">
+      <tr id="tal-015" data-talent-row data-stat="ВОЛ" data-directions="survival">
         <th scope="row"><a href="#tal-015" data-talent-name>Второй шанс</a></th>
         <td>Воля 4</td>
         <td data-talent-effect>При получении смертельного урона Герой остается с 1 Хитом. Один раз за бой.</td>
       </tr>
       
-      <tr id="tal-017" data-talent-row data-stat="СИЛ">
+      <tr id="tal-017" data-talent-row data-stat="СИЛ" data-directions="combat">
         <th scope="row"><a href="#tal-017" data-talent-name>Громила</a></th>
         <td>Сила 4</td>
         <td data-talent-effect>Герой наносит +1 урон любым оружием ближнего боя.</td>
       </tr>
       
-      <tr id="tal-018" data-talent-row data-stat="СИЛ">
+      <tr id="tal-018" data-talent-row data-stat="СИЛ" data-directions="universal">
         <th scope="row"><a href="#tal-018" data-talent-name>Дикий</a></th>
         <td>Сила 4</td>
         <td data-talent-effect>Герой чувствует единение с дикой природой. +1 все проверки и ОД без доспехов.</td>
       </tr>
       
-      <tr id="tal-019" data-talent-row data-stat="МАГ">
+      <tr id="tal-019" data-talent-row data-stat="МАГ" data-directions="combat magic-faith">
         <th scope="row"><a href="#tal-019" data-talent-name>Дитя стихий</a></th>
         <td>Магия 4</td>
         <td data-talent-effect>Герой получает бонус +1 к проверкам и урону, если находится рядом с родственной стихией.</td>
       </tr>
       
-      <tr id="tal-022" data-talent-row data-stat="ВНС">
+      <tr id="tal-022" data-talent-row data-stat="ВНС" data-directions="survival">
         <th scope="row"><a href="#tal-022" data-talent-name>Живучий</a></th>
         <td>Выносливость 4</td>
         <td data-talent-effect>Герой всегда получает больше половины эффекта от исцеления зельями и способностями.</td>
       </tr>
       
-      <tr id="tal-023" data-talent-row data-stat="ХАР">
+      <tr id="tal-023" data-talent-row data-stat="ХАР" data-directions="social">
         <th scope="row"><a href="#tal-023" data-talent-name>Жрец любви</a></th>
         <td>Харизма 4</td>
         <td data-talent-effect>Герой невероятно привлекателен и искусен в любви. +1 при проверках соблазнения.</td>
       </tr>
       
-      <tr id="tal-025" data-talent-row data-stat="ВСП">
+      <tr id="tal-025" data-talent-row data-stat="ВСП" data-directions="survival">
         <th scope="row"><a href="#tal-025" data-talent-name>Звериные рефлексы</a></th>
         <td>Восприятие 4</td>
         <td data-talent-effect>Все защиты +2 против атак по площади и провоцированных атак.</td>
       </tr>
       
-      <tr id="tal-028" data-talent-row data-stat="ИНТ">
+      <tr id="tal-028" data-talent-row data-stat="ИНТ" data-directions="knowledge-craft">
         <th scope="row"><a href="#tal-028" data-talent-name>Идеальная память</a></th>
         <td>Интеллект 4</td>
         <td data-talent-effect>Герой может запомнить все мельчайшие детали и тексты, взглянув лишь один раз.</td>
       </tr>
       
-      <tr id="tal-034" data-talent-row data-stat="ВСП">
+      <tr id="tal-034" data-talent-row data-stat="ВСП" data-directions="exploration">
         <th scope="row"><a href="#tal-034" data-talent-name>Кошачий взгляд</a></th>
         <td>Восприятие 4</td>
         <td data-talent-effect>Герой получает сумеречное зрение.</td>
       </tr>
       
-      <tr id="tal-035" data-talent-row data-stat="СИЛ">
+      <tr id="tal-035" data-talent-row data-stat="СИЛ" data-directions="combat survival">
         <th scope="row"><a href="#tal-035" data-talent-name>Кулачный боец</a></th>
         <td>Сила 4</td>
         <td data-talent-effect>Урон без оружия d4. Броня +1 при рукопашной драке без доспехов.</td>
       </tr>
       
-      <tr id="tal-037" data-talent-row data-stat="ЛВК">
+      <tr id="tal-037" data-talent-row data-stat="ЛВК" data-directions="combat exploration">
         <th scope="row"><a href="#tal-037" data-talent-name>Легкий шаг</a></th>
         <td>Ловкость 4</td>
         <td data-talent-effect>Нет штрафа за пересеченную местность, +1 ОД.</td>
       </tr>
       
-      <tr id="tal-038" data-talent-row data-stat="ХАР">
+      <tr id="tal-038" data-talent-row data-stat="ХАР" data-directions="social support">
         <th scope="row"><a href="#tal-038" data-talent-name>Лидер</a></th>
         <td>Харизма 4</td>
         <td data-talent-effect>Воодушевляет союзников, давая им +1 к мирным проверкам. Харизматичный оратор.</td>
       </tr>
       
-      <tr id="tal-039" data-talent-row data-stat="ХАР">
+      <tr id="tal-039" data-talent-row data-stat="ХАР" data-directions="survival">
         <th scope="row"><a href="#tal-039" data-talent-name>Любимец судьбы</a></th>
         <td>Харизма 4</td>
         <td data-talent-effect>Герой обладает невероятной возможностью выходить целым из самой опасной ситуации.</td>
       </tr>
       
-      <tr id="tal-045" data-talent-row data-stat="ЛВК">
+      <tr id="tal-045" data-talent-row data-stat="ЛВК" data-directions="combat universal">
         <th scope="row"><a href="#tal-045" data-talent-name>Неугомонный</a></th>
         <td>Ловкость 4</td>
         <td data-talent-effect>Дополнительное свободное действие. +2 к Инициативе.</td>
       </tr>
       
-      <tr id="tal-049" data-talent-row data-stat="ВСП">
+      <tr id="tal-049" data-talent-row data-stat="ВСП" data-directions="combat exploration">
         <th scope="row"><a href="#tal-049" data-talent-name>Острый глаз</a></th>
         <td>Восприятие 4</td>
         <td data-talent-effect>Вся дальность +2. Герой невероятно дальнозоркий.</td>
       </tr>
       
-      <tr id="tal-051" data-talent-row data-stat="ИНТ">
+      <tr id="tal-051" data-talent-row data-stat="ИНТ" data-directions="survival support">
         <th scope="row"><a href="#tal-051" data-talent-name>Полевой медик</a></th>
         <td>Интеллект 4</td>
         <td data-talent-effect>Герой умеет выводить из комы во время боя и лечить союзников проверкой Медицины.</td>
       </tr>
       
-      <tr id="tal-054" data-talent-row data-stat="МАГ">
+      <tr id="tal-054" data-talent-row data-stat="МАГ" data-directions="magic-faith">
         <th scope="row"><a href="#tal-054" data-talent-name>Призыватель</a></th>
         <td>Магия 4</td>
         <td data-talent-effect>Дает возможность подчинять призванное или зачарованное существо.</td>
       </tr>
       
-      <tr id="tal-055" data-talent-row data-stat="МАГ">
+      <tr id="tal-055" data-talent-row data-stat="МАГ" data-directions="magic-faith">
         <th scope="row"><a href="#tal-055" data-talent-name>Проводник магии</a></th>
         <td>Магия 4</td>
         <td data-talent-effect>Герой может использовать артефакты и чары &#34;касанием&#34; на расстоянии 2 клеток.</td>
       </tr>
       
-      <tr id="tal-061" data-talent-row data-stat="ВНС">
+      <tr id="tal-061" data-talent-row data-stat="ВНС" data-directions="survival">
         <th scope="row"><a href="#tal-061" data-talent-name>Толстокожий</a></th>
         <td>Выносливость 4</td>
         <td data-talent-effect>Герой получает 1 единицу Брони.</td>
       </tr>
       
-      <tr id="tal-065" data-talent-row data-stat="ВОЛ">
+      <tr id="tal-065" data-talent-row data-stat="ВОЛ" data-directions="universal">
         <th scope="row"><a href="#tal-065" data-talent-name>Холодный расчет</a></th>
         <td>Воля 4</td>
         <td data-talent-effect>Возможность раз за сцену пройти любую мирную проверку с преимуществом.</td>
       </tr>
       
-      <tr id="tal-001" data-talent-row data-stat="ВНС">
+      <tr id="tal-001" data-talent-row data-stat="ВНС" data-directions="survival">
         <th scope="row"><a href="#tal-001" data-talent-name>Адаптация</a></th>
         <td class="talent-requirement-strong">Выносливость 6</td>
         <td data-talent-effect>+2 сопротивление (зависит от локации) в начале дня. Сброс негативных эффектов за ману.</td>
       </tr>
       
-      <tr id="tal-010" data-talent-row data-stat="ВНС">
+      <tr id="tal-010" data-talent-row data-stat="ВНС" data-directions="combat">
         <th scope="row"><a href="#tal-010" data-talent-name>Великан</a></th>
         <td class="talent-requirement-strong">Выносливость 6</td>
         <td data-talent-effect>Обладатель огромного роста. +2 урон в ближнем бою и при метании.</td>
       </tr>
       
-      <tr id="tal-016" data-talent-row data-stat="ХАР">
+      <tr id="tal-016" data-talent-row data-stat="ХАР" data-directions="social">
         <th scope="row"><a href="#tal-016" data-talent-name>Главный герой</a></th>
         <td class="talent-requirement-strong">Харизма 6</td>
         <td data-talent-effect>Герой - великая историческая личность, о которой слышал каждый.</td>
       </tr>
       
-      <tr id="tal-020" data-talent-row data-stat="ЛВК">
+      <tr id="tal-020" data-talent-row data-stat="ЛВК" data-directions="combat">
         <th scope="row"><a href="#tal-020" data-talent-name>Длиннорукий</a></th>
         <td class="talent-requirement-strong">Ловкость 6</td>
         <td data-talent-effect>+1 дальность ближней атаки и досягаемость касания.</td>
       </tr>
       
-      <tr id="tal-031" data-talent-row data-stat="МАГ">
+      <tr id="tal-031" data-talent-row data-stat="МАГ" data-directions="combat magic-faith">
         <th scope="row"><a href="#tal-031" data-talent-name>Искусные чары</a></th>
         <td class="talent-requirement-strong">Магия 6</td>
         <td data-talent-effect>Дополнительный урон или точность магии за трату маны (по прогрессии).</td>
       </tr>
       
-      <tr id="tal-032" data-talent-row data-stat="ЛВК">
+      <tr id="tal-032" data-talent-row data-stat="ЛВК" data-directions="combat">
         <th scope="row"><a href="#tal-032" data-talent-name>Искусный боец</a></th>
         <td class="talent-requirement-strong">Ловкость 6</td>
         <td data-talent-effect>+2 урон необычным оружием. Любая вещь в руках становится оружием со свойствами.</td>
       </tr>
       
-      <tr id="tal-040" data-talent-row data-stat="ИНТ">
+      <tr id="tal-040" data-talent-row data-stat="ИНТ" data-directions="knowledge-craft">
         <th scope="row"><a href="#tal-040" data-talent-name>Магистр наук</a></th>
         <td class="talent-requirement-strong">Интеллект 6</td>
         <td data-talent-effect>Высшие знания выбранной науки. Не может выкинуть на кубах ниже 11.</td>
       </tr>
       
-      <tr id="tal-042" data-talent-row data-stat="МАГ">
+      <tr id="tal-042" data-talent-row data-stat="МАГ" data-directions="magic-faith knowledge-craft">
         <th scope="row"><a href="#tal-042" data-talent-name>Мастер артефактов</a></th>
         <td class="talent-requirement-strong">Магия 6</td>
         <td data-talent-effect>Меняет свойства артефактов, которые долго носит, или создает их из обычных вещей.</td>
       </tr>
       
-      <tr id="tal-043" data-talent-row data-stat="ИНТ">
+      <tr id="tal-043" data-talent-row data-stat="ИНТ" data-directions="social">
         <th scope="row"><a href="#tal-043" data-talent-name>Мудрец</a></th>
         <td class="talent-requirement-strong">Интеллект 6</td>
         <td data-talent-effect>Герой исповедует собственную философию, притягивая последователей к своему учению.</td>
       </tr>
       
-      <tr id="tal-044" data-talent-row data-stat="ХАР">
+      <tr id="tal-044" data-talent-row data-stat="ХАР" data-directions="universal">
         <th scope="row"><a href="#tal-044" data-talent-name>Невероятная удача</a></th>
         <td class="talent-requirement-strong">Харизма 6</td>
         <td data-talent-effect>Раз в день можно перебросить свой или направленный на героя критический бросок.</td>
       </tr>
       
-      <tr id="tal-052" data-talent-row data-stat="ВОЛ">
+      <tr id="tal-052" data-talent-row data-stat="ВОЛ" data-directions="magic-faith">
         <th scope="row"><a href="#tal-052" data-talent-name>Предсказатель</a></th>
         <td class="talent-requirement-strong">Воля 6</td>
         <td data-talent-effect>Герой может делать предсказания на будущее.</td>
       </tr>
       
-      <tr id="tal-053" data-talent-row data-stat="ВСП">
+      <tr id="tal-053" data-talent-row data-stat="ВСП" data-directions="survival">
         <th scope="row"><a href="#tal-053" data-talent-name>Предчувствие</a></th>
         <td class="talent-requirement-strong">Восприятие 6</td>
         <td data-talent-effect>+1 ко всем Защитам. Раз в день может избежать любого урона.</td>
       </tr>
       
-      <tr id="tal-058" data-talent-row data-stat="ВСП">
+      <tr id="tal-058" data-talent-row data-stat="ВСП" data-directions="combat">
         <th scope="row"><a href="#tal-058" data-talent-name>Стремительный</a></th>
         <td class="talent-requirement-strong">Восприятие 6</td>
         <td data-talent-effect>Переброс инициативы. При самой высокой инициативе ходит дважды.</td>
       </tr>
       
-      <tr id="tal-059" data-talent-row data-stat="ВОЛ">
+      <tr id="tal-059" data-talent-row data-stat="ВОЛ" data-directions="magic-faith social">
         <th scope="row"><a href="#tal-059" data-talent-name>Телепат</a></th>
         <td class="talent-requirement-strong">Воля 6</td>
         <td data-talent-effect>Может передавать мысленные сигналы и манипулировать с разумом.</td>
