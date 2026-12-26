@@ -180,6 +180,39 @@ input::placeholder { color: var(--muted); }
 .prose blockquote { margin: 2rem 0; border-left: 2px solid var(--gold); padding-left: 1.25rem; font-style: italic; }
 .prose pre, .prose table { display: block; overflow-x: auto; }
 .prose :is(td, th) { padding: .5rem; border-bottom: 1px solid var(--line); }
+/* About: the first video list contains illustrated links, not embedded players. */
+.prose #author-videos + ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+  padding: 0;
+  margin: 1rem 0 0;
+  list-style: none;
+}
+.prose #author-videos + ul > li {
+  min-width: 0;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: .8rem;
+}
+.prose #author-videos + ul > li > p { margin: .55rem 0 0; font-size: .96rem; line-height: 1.5; }
+.prose #author-videos + ul > li > p:first-child { margin: 0; }
+.prose #author-videos + ul > li a {
+  display: flex;
+  flex-direction: column;
+  gap: .7rem;
+  text-decoration: none;
+  font: 1.2rem/1.35 var(--serif);
+}
+.prose #author-videos + ul > li a:hover strong { text-decoration: underline; }
+.prose #author-videos + ul > li a > img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.prose #author-videos + ul > li > p > em:only-child { color: var(--muted); font: .85rem/1.4 var(--sans); }
+.prose #author-videos ~ h3 + ul { padding-left: 1.2rem; }
+.prose #author-videos ~ h3 + ul > li { margin-block: .45rem; }
+@media (max-width: 38rem) {
+  .prose #author-videos + ul { grid-template-columns: minmax(0, 1fr); }
+}
+
 /* Teams */
 #roster { margin-top: 1.45em; }
 .party-member-heading { display: flex; align-items: baseline; gap: .45rem; }
