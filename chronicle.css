@@ -230,8 +230,20 @@ input::placeholder { color: var(--muted); }
 }
 .talent-filters { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: end; font: 1rem/1.5 var(--sans); }
 .talent-filters[hidden], .talent-table tr[hidden] { display: none; }
-.talent-filters label { flex: 1 1 14rem; min-width: 0; }
-.talent-filters :is(input, select) { display: block; width: 100%; margin-top: .25rem; }
+.talent-control { flex: 1 1 14rem; min-width: 0; }
+.talent-control :is(input, select) { display: block; width: 100%; margin-top: .25rem; }
+.talent-thresholds { flex: 1 0 100%; min-width: 0; border: 0; padding: 0; margin: 0; }
+.talent-thresholds legend { padding: 0; margin-bottom: .35rem; }
+.talent-chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+.talent-chip { display: inline-flex; align-items: center; gap: .3rem; padding: .45rem .65rem; min-height: 2.75rem; border: 1px solid #686961; border-radius: .25rem; cursor: pointer; }
+.talent-chip input[type="radio"] { width: auto; margin: 0; padding: 0; accent-color: var(--gold); flex: none; }
+.talent-chip:has(input:checked) { border-color: var(--gold); background: var(--panel); font-weight: 600; }
+.talent-chip:focus-within { outline: 2px solid var(--gold); outline-offset: 3px; }
+.talent-count-hint { color: var(--muted); font-size: .85rem; }
+.talent-reset { min-height: 2.75rem; font: inherit; color: var(--gold); background: transparent; border: 1px solid #686961; border-radius: .25rem; padding: .55rem .85rem; cursor: pointer; }
+.talent-reset:hover { border-color: var(--gold); }
+.talent-pin { display: block; color: var(--muted); font: .78rem/1.35 var(--sans); margin-top: .25rem; }
+.talent-pin[hidden] { display: none; }
 .talent-filters select { padding: .7rem 1rem; font: inherit; background: var(--panel); border: 1px solid #686961; border-radius: .25rem; color: inherit; }
 .talent-filters p { flex: 1 0 100%; margin: 0; }
 .prose .talent-table { display: table; width: 100%; table-layout: fixed; border-collapse: collapse; font-size: .96rem; }
