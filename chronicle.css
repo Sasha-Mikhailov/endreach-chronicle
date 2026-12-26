@@ -206,50 +206,19 @@ input::placeholder { color: var(--muted); }
   .brand { font-size: 1rem; }
 }
 
-/* A compact tool heading keeps the catalogue of talents close to its controls. */
-.cover.cover--tool {
-  min-height: clamp(8rem, 13vw, 12rem);
-  padding-block: 1rem;
-  align-items: center;
-}
-.cover--tool h1 { font-size: clamp(2.05rem, 3.8vw, 3.25rem); }
-.cover--tool > img {
-  inset-inline-start: auto;
-  width: min(60%, 52rem);
-}
-.cover--tool.cover--illustrated::after {
-  background: linear-gradient(90deg, #111419 0%, #111419 33%, #111419bc 50%, #11141918 78%);
-}
-.cover--tool + .reading { margin-top: 1.25rem; }
-@media (max-width: 50rem) {
-  .cover.cover--tool { min-height: clamp(7rem, 19vw, 9rem); }
-  .cover--tool > img { width: 65%; }
-  .cover--tool.cover--illustrated::after {
-    background: linear-gradient(90deg, #111419 0%, #111419f2 26%, #1114199c 48%, #11141918 78%);
-  }
-}
 .talent-filters { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: end; font: 1rem/1.5 var(--sans); }
 .talent-filters[hidden], .talent-table tr[hidden] { display: none; }
-.talent-control { flex: 1 1 14rem; min-width: 0; }
-.talent-control :is(input, select) { display: block; width: 100%; margin-top: .25rem; }
-.talent-thresholds { flex: 1 0 100%; min-width: 0; border: 0; padding: 0; margin: 0; }
-.talent-thresholds legend { padding: 0; margin-bottom: .35rem; }
-.talent-chips { display: flex; flex-wrap: wrap; gap: .4rem; }
-.talent-chip { display: inline-flex; align-items: center; gap: .3rem; padding: .45rem .65rem; min-height: 2.75rem; border: 1px solid #686961; border-radius: .25rem; cursor: pointer; }
-.talent-chip input[type="radio"] { width: auto; margin: 0; padding: 0; accent-color: var(--gold); flex: none; }
-.talent-chip:has(input:checked) { border-color: var(--gold); background: var(--panel); font-weight: 600; }
-.talent-chip:focus-within { outline: 2px solid var(--gold); outline-offset: 3px; }
-.talent-count-hint { color: var(--muted); font-size: .85rem; }
-.talent-reset { min-height: 2.75rem; font: inherit; color: var(--gold); background: transparent; border: 1px solid #686961; border-radius: .25rem; padding: .55rem .85rem; cursor: pointer; }
-.talent-reset:hover { border-color: var(--gold); }
-.talent-pin { display: block; color: var(--muted); font: .78rem/1.35 var(--sans); margin-top: .25rem; }
-.talent-pin[hidden] { display: none; }
+.talent-filters label { flex: 0 1 18rem; min-width: 0; }
+.talent-filters select { display: block; width: 100%; margin-top: .25rem; }
 .talent-filters select { padding: .7rem 1rem; font: inherit; background: var(--panel); border: 1px solid #686961; border-radius: .25rem; color: inherit; }
 .talent-filters p { flex: 1 0 100%; margin: 0; }
+.talent-filters p:empty { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .prose .talent-table { display: table; width: 100%; table-layout: fixed; border-collapse: collapse; font-size: .96rem; }
 .talent-table :is(th, td) { text-align: left; vertical-align: top; overflow-wrap: anywhere; }
 .talent-table thead th:nth-child(1) { width: 26%; }
 .talent-table thead th:nth-child(2) { width: 23%; }
+.talent-requirement-unknown { color: var(--muted); }
+.talent-requirement-unknown-full { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .talent-table .talent-requirement-strong { color: var(--gold); font-weight: bold; }
 .talent-table tr:target { background: var(--panel); outline: 1px solid var(--gold); }
 @media (max-width: 35rem) {
