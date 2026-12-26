@@ -211,8 +211,8 @@ input::placeholder { color: var(--muted); }
 .talent-filters { font: .95rem/1.45 var(--sans); margin-bottom: .65rem; }
 .talent-filters[hidden], .talent-table tr[hidden] { display: none; }
 .talent-stat-group { min-width: 0; border: 0; padding: 0; margin: 0; }
-.talent-stat-group legend { padding: 0; color: var(--gold); font-weight: 600; }
-.talent-filters .talent-filter-hint { color: var(--muted); font-size: .85rem; margin: .15rem 0 0; }
+.talent-stat-group legend { padding: 0; color: var(--gold); font: 600 1.25rem/1.3 var(--sans); }
+.talent-filters .talent-filter-hint { color: var(--muted); font-size: .85rem; margin: .2rem 0 0; }
 .talent-stat-options {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -228,7 +228,8 @@ input::placeholder { color: var(--muted); }
   min-height: 2.75rem;
   min-width: 0;
   padding: .3rem .45rem;
-  border-bottom: 2px solid transparent;
+  border: 1px solid #78664b;
+  border-radius: .35rem;
   color: var(--gold);
   font: 700 1rem/1.35 var(--serif);
   text-transform: lowercase;
@@ -250,13 +251,14 @@ input::placeholder { color: var(--muted); }
   }
   .talent-stat-options label:has(input:checked) {
     background: #d3b57f18;
-    border-bottom-color: var(--gold);
+    border-color: var(--gold);
+    box-shadow: inset 0 -1px 0 var(--gold);
   }
-  .talent-stat-options label:not(:has(input:checked)):hover { background: #d3b57f0b; }
+  .talent-stat-options label:not(:has(input:checked)):hover { background: #d3b57f0b; border-color: #a68e60; }
   .talent-stat-options label:has(input:focus-visible) { outline: 2px solid var(--gold); outline-offset: 2px; }
   @media (forced-colors: active) {
     .talent-stat-options input[type="checkbox"] { position: static; width: 1.05rem; height: 1.05rem; overflow: visible; clip-path: none; }
-    .talent-stat-options label:has(input:checked) { background: Canvas; border-bottom-color: Highlight; }
+    .talent-stat-options label:has(input:checked) { background: Canvas; border-color: Highlight; box-shadow: none; }
     .talent-stat-options label:has(input:focus-visible) { outline-color: Highlight; }
   }
 }
