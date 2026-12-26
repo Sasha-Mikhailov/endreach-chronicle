@@ -38,29 +38,36 @@ if (catalog) {
 const talents = document.querySelector('[data-talents]');
 if (talents) {
   const controls = talents.querySelector('[data-talent-filters]');
-  const stat = talents.querySelector('[data-talent-stat]');
-  const status = talents.querySelector('[data-talent-status]');
+  const checkboxes = [...talents.querySelectorAll('[data-talent-stat-checkbox]')];
+  const count = talents.querySelector('[data-talent-count]');
+  const notice = talents.querySelector('[data-talent-notice]');
   const rows = [...talents.querySelectorAll('[data-talent-row]')];
 
-  function updateTalents(scroll = false) {
-    const target = /^#tal-[0-9]{3}$/.test(location.hash)
-      ? document.getElementById(location.hash.slice(1)) : null;
-    let matches = 0;
-    let pinned = false;
-    for (const row of rows) {
-      const match = !stat.value || row.dataset.stat === stat.value;
-      if (match) matches++;
-      if (!match && row === target) pinned = true;
-      row.hidden = !match && row !== target;
+  // When markup and script come from different releases, leave the full table visible.
+  if (controls && checkboxes.length && count && notice) {
+    function updateTalents(scroll = false) {
+      const selected = new Set(checkboxes.filter(input => input.checked).map(input => input.value));
+      const target = /^#tal-[0-9]{3}$/.test(location.hash)
+        ? document.getElementById(location.hash.slice(1)) : null;
+      let matches = 0;
+      let pinned = false;
+      for (const row of rows) {
+        const match = !selected.size || selected.has(row.dataset.stat);
+        if (match) matches++;
+        if (!match && row === target) pinned = true;
+        row.hidden = !match && row !== target;
+      }
+      count.textContent = selected.size && matches ? 'Найдено талантов: ' + matches + '.' : '';
+      notice.textContent = [
+        !matches ? 'По фильтру ничего не найдено.' : '',
+        pinned ? 'Талант по ссылке показан вне фильтра.' : ''
+      ].filter(Boolean).join(' ');
+      if (scroll && target && talents.contains(target)) target.scrollIntoView();
     }
-    status.textContent = (stat.value
-      ? (matches ? 'Найдено талантов: ' + matches + '.' : 'По фильтру ничего не найдено.') : '')
-      + (pinned ? ' Талант по ссылке показан вне фильтра.' : '');
-    if (scroll && target && talents.contains(target)) target.scrollIntoView();
-  }
 
-  stat.addEventListener('change', () => updateTalents());
-  window.addEventListener('hashchange', () => updateTalents(true));
-  controls.hidden = false;
-  updateTalents();
+    for (const input of checkboxes) input.addEventListener('change', () => updateTalents());
+    window.addEventListener('hashchange', () => updateTalents(true));
+    controls.hidden = false;
+    updateTalents();
+  }
 }

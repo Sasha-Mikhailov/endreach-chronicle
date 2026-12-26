@@ -60,13 +60,30 @@
       
 <section data-talents aria-label="Список талантов">
   <div class="talent-filters" data-talent-filters hidden>
-    <label>Характеристика
-      <select data-talent-stat>
-        <option value="">Все таланты</option>
-        <option value="СИЛ">Сила</option><option value="ЛВК">Ловкость</option><option value="ВНС">Выносливость</option><option value="ИНТ">Интеллект</option><option value="ВОЛ">Воля</option><option value="ХАР">Харизма</option><option value="МАГ">Магия</option><option value="ВСП">Восприятие</option>
-      </select>
-    </label>
-    <p role="status" data-talent-status></p>
+    <fieldset class="talent-stat-group">
+      <legend>Характеристики</legend>
+      <p class="talent-filter-hint">Без выбора — все таланты.</p>
+      <div class="talent-stat-options">
+        
+        <label><input type="checkbox" value="СИЛ" data-talent-stat-checkbox> Сила</label>
+        
+        <label><input type="checkbox" value="ЛВК" data-talent-stat-checkbox> Ловкость</label>
+        
+        <label><input type="checkbox" value="ВНС" data-talent-stat-checkbox> Выносливость</label>
+        
+        <label><input type="checkbox" value="ИНТ" data-talent-stat-checkbox> Интеллект</label>
+        
+        <label><input type="checkbox" value="ВОЛ" data-talent-stat-checkbox> Воля</label>
+        
+        <label><input type="checkbox" value="ХАР" data-talent-stat-checkbox> Харизма</label>
+        
+        <label><input type="checkbox" value="МАГ" data-talent-stat-checkbox> Магия</label>
+        
+        <label><input type="checkbox" value="ВСП" data-talent-stat-checkbox> Восприятие</label>
+        
+      </div>
+    </fieldset>
+    <p role="status" data-talent-status><span class="talent-filter-count" data-talent-count></span><span data-talent-notice></span></p>
   </div>
   <table class="talent-table" aria-label="Таланты">
     <thead><tr><th scope="col">Название</th><th scope="col">Требование</th><th scope="col">Эффект</th></tr></thead>
