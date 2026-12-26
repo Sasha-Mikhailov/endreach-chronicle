@@ -59,6 +59,8 @@ footer { border-top: 1px solid var(--line); margin-top: 4rem; }
   padding-block: clamp(2rem, 5vw, 5rem);
 }
 .cover:has(img) { min-height: clamp(18rem, 27vw, 28rem); }
+/* Preserve the upper flame and lower dice in the illustrated talents heading. */
+.cover.cover--tall:has(img) { min-height: max(clamp(18rem, 27vw, 28rem), 29vw); }
 .front:has(img) { min-height: clamp(22rem, 33vw, 33rem); }
 .front.cover--illustrated > img { object-position: var(--home-cover-position); }
 .cover img, .cover::after {
